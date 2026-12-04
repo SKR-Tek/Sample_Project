@@ -473,7 +473,7 @@ def main():
     # =========================================================================
     s.text("3. ESP32-S3-WROOM-1-N8R8 MCU & STRAPPING", 241.3, 45.72, size=2.54, bold=True)
     u1 = s.add("RF_Module:ESP32-S3-WROOM-1", "U1", "ESP32-S3-WROOM-1-N8R8", 304.8, 139.7,
-               footprint="RF_Module:ESP32-S3-WROOM-1", lcsc="C2913201",
+               footprint="SKR_Local:ESP32-S3-WROOM-1_2L", lcsc="C2913201",
                fields=mk_fields("ESP32-S3-WROOM-1-N8R8", "Espressif", "Wi-Fi/BLE5 Module 8MB Flash 8MB Octal PSRAM", ds_url("C2913201")))
 
     # Power & Decoupling C8 on U1

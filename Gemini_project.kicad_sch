@@ -24128,7 +24128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "SKR_Local:ESP32-S3-WROOM-1_2L"
 			(at 304.8 139.7 0)
 			(hide yes)
 			(show_name no)

@@ -1,0 +1,158 @@
+{
+  "J1": {
+    "pads": {
+      "1": "+5V",
+      "2": "GND"
+    },
+    "dx": 5.2,
+    "dy": 0.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J2": {
+    "text": "BAT1S",
+    "dx": 1.2,
+    "dy": 6.2,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J3": {
+    "text": "USB-C",
+    "dx": -8.5,
+    "dy": -3.2,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J4": {
+    "text": "PT100",
+    "dx": -7.5,
+    "dy": -8.8,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J5": {
+    "text": "OLED",
+    "dx": 3.8,
+    "dy": 2.3,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J6": {
+    "text": "DOOR",
+    "dx": -1.0,
+    "dy": -4.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J7": {
+    "text": "BUZZ",
+    "dx": 1.2,
+    "dy": -2.5,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J8": {
+    "text": "MUTEJ",
+    "dx": 5.2,
+    "dy": 0.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J9": {
+    "text": "SPI2",
+    "dx": 7.6,
+    "dy": -2.4,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J10": {
+    "text": "UART1",
+    "dx": 3.8,
+    "dy": -2.4,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J11": {
+    "text": "1W",
+    "dx": 0.0,
+    "dy": -3.2,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J12": {
+    "text": "TMPR",
+    "dx": -4.2,
+    "dy": 0.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "J13": {
+    "text": "HOOT",
+    "dx": 3.2,
+    "dy": -2.4,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "SW1": {
+    "text": "RST",
+    "dx": -4.8,
+    "dy": 0.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "SW2": {
+    "text": "BOOT",
+    "dx": 0.0,
+    "dy": 3.8,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "SW3": {
+    "text": "MUTE",
+    "dx": 0.0,
+    "dy": 4.8,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "LED1": {
+    "text": "PWR",
+    "dx": -3.5,
+    "dy": 0.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "LED2": {
+    "text": "NET",
+    "dx": -3.5,
+    "dy": 0.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "LED3": {
+    "text": "ALM",
+    "dx": -3.5,
+    "dy": 0.0,
+    "size": 1.0,
+    "sides": "F"
+  },
+  "_texts": [
+    {
+      "text": "SKR Tek V1.0",
+      "at": [
+        17.0,
+        4.0
+      ],
+      "size": 1.0,
+      "sides": "F"
+    },
+    {
+      "text": "CR2032+",
+      "at": [
+        75.0,
+        50.8
+      ],
+      "size": 1.0,
+      "sides": "B"
+    }
+  ]
+}

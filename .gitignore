@@ -8,6 +8,7 @@
 datasheets/*.pdf
 datasheets/manifest.json
 
-# Temporary analysis caches
+# Temporary analysis & live preview caches
 analysis/
+live_preview/
 bom/orders/
