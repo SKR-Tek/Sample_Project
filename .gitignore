@@ -12,3 +12,10 @@ datasheets/manifest.json
 analysis/
 live_preview/
 bom/orders/
+
+# KiCad lock, session, and local history files
+.history/
+~*.lck
+*.kicad_prl
+*-backups/
+__pycache__/
