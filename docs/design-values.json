@@ -22,8 +22,8 @@
       "name": "MAINS_SENSE_DIVIDER",
       "ref": "R2,R3",
       "value": "10k / 15k",
-      "equation": "V_SENSE = V_5V_IN * R3 / (R2 + R3) = 4.95V * 15k / 25k = 2.97V (VIH_min = 0.75*3.3V = 2.475V)",
-      "result": "2.97 V nominal at 4.95 V input (2.76 V at 4.60 V sag, clamped at 3.3 V by D2)",
+      "equation": "V_SENSE = V_5V_IN * R3 / (R2 + R3) = 4.96V * 15k / 25k = 2.98V (VIH_min = 0.75*3.3V = 2.475V); D2 B5819W clamp to +3V3",
+      "result": "2.98 V nominal at 4.96 V input (2.76 V at 4.60 V sag, clamped at ~3.55 V by D2 B5819W to +3V3)",
       "inputs": [
         {
           "ref": "U1",
