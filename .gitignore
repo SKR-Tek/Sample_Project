@@ -1,0 +1,13 @@
+# KiCad lock & backup files
+*.lck
+~*.lck
+*.bak
+*_autosave-*
+
+# Downloaded datasheet PDFs (re-downloadable via LCSC)
+datasheets/*.pdf
+datasheets/manifest.json
+
+# Temporary analysis caches
+analysis/
+bom/orders/

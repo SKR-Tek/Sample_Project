@@ -1,0 +1,24 @@
+{
+  "decisions": [
+    {"ref": "U1", "pin": "15", "name": "IO3", "decision": "NC - JTAG strapping pin; left unconnected per ESP32-S3 strapping guidelines"},
+    {"ref": "U1", "pin": "16", "name": "IO46", "decision": "NC - Boot/ROM log strapping pin (internal pull-down); left unconnected"},
+    {"ref": "U1", "pin": "24", "name": "IO47", "decision": "NC - Unused GPIO"},
+    {"ref": "U1", "pin": "25", "name": "IO48", "decision": "NC - Unused GPIO"},
+    {"ref": "U1", "pin": "26", "name": "IO45", "decision": "NC - VDD_SPI strapping pin (internal pull-down = 3.3V); left unconnected"},
+    {"ref": "U1", "pin": "28", "name": "IO35", "decision": "NC - Reserved for internal 8MB Octal SPI PSRAM on N8R8"},
+    {"ref": "U1", "pin": "29", "name": "IO36", "decision": "NC - Reserved for internal 8MB Octal SPI PSRAM on N8R8"},
+    {"ref": "U1", "pin": "30", "name": "IO37", "decision": "NC - Reserved for internal 8MB Octal SPI PSRAM on N8R8"},
+    {"ref": "U1", "pin": "31", "name": "IO38", "decision": "NC - Unused GPIO"},
+    {"ref": "U1", "pin": "32", "name": "IO39", "decision": "NC - Unused JTAG MTCK"},
+    {"ref": "U1", "pin": "33", "name": "IO40", "decision": "NC - Unused JTAG MTDO"},
+    {"ref": "U1", "pin": "34", "name": "IO41", "decision": "NC - Unused JTAG MTDI"},
+    {"ref": "U1", "pin": "35", "name": "IO42", "decision": "NC - Unused JTAG MTMS"},
+    {"ref": "U2", "pin": "17", "name": "N.C.", "decision": "NC - MAX31865 pin 17 marked Do Not Connect in datasheet Table p.8"},
+    {"ref": "U3", "pin": "1", "name": "32kHz", "decision": "NC - Open-drain 32kHz output unused; datasheet permits leaving open"},
+    {"ref": "U3", "pin": "4", "name": "RST", "decision": "NC - Has internal 50k pull-up; datasheet prohibits external pull-up; left open"},
+    {"ref": "U3", "pin": "5-12", "name": "N.C.", "decision": "TIED TO GND - DS3231SN datasheet p.9 explicitly mandates connecting pins 5-12 to GND"},
+    {"ref": "U4", "pin": "4", "name": "NC", "decision": "NC - TLV75733PDBVR SOT-23-5 pin 4 no internal connection"},
+    {"ref": "U5", "pin": "1", "name": "TEMP", "decision": "TIED TO GND - Disables NTC monitoring on 2-wire protected 18650 pack per TP4056 datasheet p.7"},
+    {"ref": "J_USB", "pin": "A8/B8", "name": "SBU1/SBU2", "decision": "NC - Unused sideband pins on USB 2.0 Type-C receptacle"}
+  ]
+}

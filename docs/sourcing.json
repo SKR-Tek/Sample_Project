@@ -1,0 +1,19 @@
+{
+  "assembler": "JLCPCB",
+  "region": "global",
+  "boards": 5,
+  "attrition": 0.1,
+  "min_stock": 500,
+  "assembly_mode": "Economic",
+  "assembly_side": "top",
+  "verified_date": "2026-12-04",
+  "exceptions": [
+    {
+      "lcsc": "C165948",
+      "mpn": "TYPE-C-31-M-12",
+      "reason": "Zero Basic or Preferred Extended SMD USB-C receptacles exist in JLCPCB live catalog (2026-12-04); C165948 has 366,646 stock and exact KiCad 10 footprint match.",
+      "approved_by": "Lead Hardware Engineer",
+      "date": "2026-12-04"
+    }
+  ]
+}

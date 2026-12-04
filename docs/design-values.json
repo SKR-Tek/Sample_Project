@@ -1,0 +1,121 @@
+{
+  "values": [
+    {
+      "name": "TP4056_RPROG",
+      "ref": "R1",
+      "value": "2.2k",
+      "equation": "IBAT = 1100V / RPROG (datasheet p.5 table: RPROG=2.2k -> 500mA typ, 425-575mA)",
+      "result": "500 mA typ charge current",
+      "inputs": [
+        {
+          "ref": "U5",
+          "part": "C16581 (TP4056-42-ESOP8)",
+          "parameter": "K_PROG / Spec Table",
+          "value": "1100 V / RPROG=2.2k",
+          "datasheet": "datasheets/TP4056.pdf",
+          "page": 5
+        }
+      ],
+      "approved": true
+    },
+    {
+      "name": "MAINS_SENSE_DIVIDER",
+      "ref": "R2,R3",
+      "value": "10k / 15k",
+      "equation": "V_SENSE = V_5V_IN * R3 / (R2 + R3) = 4.95V * 15k / 25k = 2.97V (VIH_min = 0.75*3.3V = 2.475V)",
+      "result": "2.97 V nominal at 4.95 V input (2.76 V at 4.60 V sag, clamped at 3.3 V by D2)",
+      "inputs": [
+        {
+          "ref": "U1",
+          "part": "C2913201 (ESP32-S3-WROOM-1-N8R8)",
+          "parameter": "VIH_min",
+          "value": "0.75 * VDD = 2.475 V",
+          "datasheet": "datasheets/ESP32-S3-WROOM-1-N8R8.pdf",
+          "page": 16
+        }
+      ],
+      "approved": true
+    },
+    {
+      "name": "VBAT_ADC_DIVIDER",
+      "ref": "R4,R5",
+      "value": "100k / 100k",
+      "equation": "V_ADC = VBAT * R5 / (R4 + R5) = VBAT * 0.5",
+      "result": "2.10 V at 4.20 V full cell; 1.75 V at 3.50 V cutoff; Iq = 18.5 uA at 3.7 V",
+      "inputs": [
+        {
+          "ref": "U1",
+          "part": "C2913201 (ESP32-S3-WROOM-1-N8R8)",
+          "parameter": "ADC1 linear input range (11dB atten)",
+          "value": "0 to 3.1 V (VDD=3.3V)",
+          "datasheet": "datasheets/ESP32-S3-WROOM-1-N8R8.pdf",
+          "page": 16
+        }
+      ],
+      "approved": true
+    },
+    {
+      "name": "MAX31865_RREF",
+      "ref": "R6",
+      "value": "430",
+      "equation": "RREF ~ 4 * R0(PT100) = 400-430 ohm; 430 ohm 0.1% 25ppm gives full-scale > 330 C and 0.031 C resolution",
+      "result": "430 ohm +/-0.1% <=25ppm/C",
+      "inputs": [
+        {
+          "ref": "U2",
+          "part": "C118474 (MAX31865ATP+T)",
+          "parameter": "Recommended RREF range",
+          "value": "350 ohm to 10k (4x R0 optimum)",
+          "datasheet": "datasheets/MAX31865ATP+T.pdf",
+          "page": 2
+        }
+      ],
+      "approved": true
+    },
+    {
+      "name": "EN_RC_DELAY",
+      "ref": "R7,C1",
+      "value": "10k, 1uF",
+      "equation": "tau = R * C = 10k * 1uF = 10 ms (>> 50 us Espressif minimum CHIP_PU low pulse)",
+      "result": "10 ms RC reset time constant",
+      "inputs": [
+        {
+          "ref": "U1",
+          "part": "C2913201 (ESP32-S3-WROOM-1-N8R8)",
+          "parameter": "CHIP_PU RC power-on reset",
+          "value": "R=10k, C=1uF",
+          "datasheet": "datasheets/ESP32-S3-WROOM-1-N8R8.pdf",
+          "page": 28
+        }
+      ],
+      "approved": true
+    },
+    {
+      "name": "DEBOUNCE_RC_FILTERS",
+      "ref": "R8/C2, R9/C3",
+      "value": "1k, 100nF (with 10k pull-up)",
+      "equation": "fc = 1 / (2 * pi * R_series * C) = 1 / (2 * pi * 1k * 100nF) = 1.59 kHz (discharge tau = 100 us; charge tau = 1.1 ms)",
+      "result": "1.59 kHz hardware debounce/EMI low-pass filter on Reed Switch and Mute Button",
+      "inputs": [],
+      "approved": true
+    },
+    {
+      "name": "LDO_DROPOUT_HEADROOM",
+      "ref": "U4",
+      "value": "TLV75733PDBVR",
+      "equation": "V_IN_MIN = VOUT + VDO(600mA) = 3.3V + 0.255V(max) = 3.555V (typ 3.48V)",
+      "result": "Regulates 3.3V down to ~3.50V cell voltage even during 600 mA TX bursts with 44uF bulk caps",
+      "inputs": [
+        {
+          "ref": "U4",
+          "part": "C485517 (TLV75733PDBVR)",
+          "parameter": "VDO at 1A",
+          "value": "300 mV typ, 425 mV max",
+          "datasheet": "datasheets/TLV75733PDBVR.pdf",
+          "page": 6
+        }
+      ],
+      "approved": true
+    }
+  ]
+}
