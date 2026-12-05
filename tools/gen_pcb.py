@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage 1 PCB Generator (Collision-Verified Placement, Labels, Stackup, Design Rules)."""
+"""Stage 1 PCB Generator (4-Layer JLCPCB Stackup, Collision-Verified Placement, Labels, Design Rules)."""
 import json
 import math
 import os
@@ -13,7 +13,7 @@ PREVIEW_DIR = os.path.join(PROJ_DIR, "live_preview")
 SKILLS_SCRIPTS = r"C:\Users\shrir\.gemini\skills\kicad-pcb-workflow\scripts"
 
 sys.path.insert(0, SKILLS_SCRIPTS)
-from kicad_sexpr import Board, load, resolve_libraries  # noqa: E402
+from kicad_sexpr import Board, Sym, load, resolve_libraries  # noqa: E402
 
 NET_XML = os.path.join(ANALYSIS_DIR, "net.xml")
 OUT_PCB = os.path.join(PROJ_DIR, "Gemini_project.kicad_pcb")
@@ -39,19 +39,19 @@ PLACEMENT = {
     "C1":  [26.5, 14.4, 0],
     # Analog Quiet Zone (Top-Right): U2 rot=90 puts 1..5 bottom (R6), 6..10 right (R34/R35/C14->U7->J4), 11..15 top (SPI), 16..20 left (AVDD/DVDD/DRDY)
     "J4":  [74.2, 20.5, 90],
-    "U7":  [67.2, 16.0, 0],
+    "U7":  [67.2, 16.0, 90],
     "R34": [62.2, 14.5, 0],
     "R35": [62.2, 12.2, 0],
     "C14": [62.2, 17.0, 0],
     "U2":  [57.0, 14.5, 90],
     "R6":  [57.0, 19.4, 0],
-    "FB1": [51.8, 10.2, 0],
-    "C16": [51.8, 13.0, 0],
-    "C10": [51.8, 15.6, 0],
-    "C9":  [51.8, 7.6, 0],
+    "FB1": [52.2, 10.2, 0],
+    "C16": [52.2, 13.0, 0],
+    "C10": [52.2, 15.6, 0],
+    "C9":  [52.2, 7.6, 0],
     "R13": [57.0, 9.2, 0],
     "SW2": [53.2, 24.6, 0],
-    "C7":  [50.6, 20.2, 90],
+    "C7":  [52.6, 19.2, 90],
     "J13": [59.3, 22.4, 90],
     "J7":  [66.2, 22.4, 90],
 
@@ -67,7 +67,7 @@ PLACEMENT = {
     "R2":  [26.5, 16.8, 0],
     "R3":  [26.5, 19.2, 0],
     "C2":  [21.6, 21.4, 0],
-    "D2":  [26.5, 21.8, 0],
+    "D2":  [25.8, 21.8, 0],
 
     # TP4056 Charger + 18650 JST-XH + VBAT_ADC (Mid-Left)
     "U5":  [12.8, 28.0, 0],
@@ -86,20 +86,20 @@ PLACEMENT = {
     "C19": [23.2, 25.4, 90],
     "C15": [25.6, 25.4, 90],
     "U4":  [23.5, 30.4, 0],
-    "C20": [28.0, 27.8, 90],
-    "C21": [28.0, 32.0, 90],
+    "C20": [27.5, 29.2, 90],
+    "C21": [27.5, 32.8, 90],
 
     # USB-C Bench Flashing & ESD + Status LEDs (Bottom-Left)
     "J3":  [19.0, 55.6, 0],
-    "D9":  [14.8, 46.2, 90],
+    "D9":  [14.4, 46.2, 90],
     "C23": [13.4, 41.6, 0],
     "C24": [17.0, 41.6, 0],
-    "D3":  [20.6, 47.6, 0],
+    "D3":  [18.1, 47.0, 90],
     "U6":  [25.8, 48.2, 0],
     "R28": [26.2, 51.8, 0],
     "R29": [26.2, 54.0, 0],
-    "R32": [27.0, 45.2, 0],
-    "R33": [27.0, 43.0, 0],
+    "R32": [27.0, 43.0, 0],
+    "R33": [27.0, 45.2, 0],
 
     "LED1": [6.8, 40.5, 0],
     "R24":  [10.0, 40.5, 0],
@@ -112,26 +112,26 @@ PLACEMENT = {
     "U8":  [37.2, 24.5, 0],
     "C13": [31.2, 24.0, 90],
     "R14": [30.6, 28.0, 0],
-    "R36": [43.2, 24.5, 90],
+    "R36": [44.0, 27.2, 0],
 
     "U3":  [38.5, 33.5, 0],
     "C11": [31.0, 32.0, 90],
     "C12": [45.8, 32.0, 90],
     "R15": [45.8, 35.8, 90],
-    "R25": [31.0, 35.8, 0],
-    "R26": [31.0, 38.2, 0],
+    "R25": [30.9, 35.8, 0],
+    "R26": [30.9, 38.2, 0],
 
     # CR2032 Coin Cell Holder in clean bay (circle center = (67.6, 41.2), r = 11.6)
     "BT1": [55.2, 41.2, 0],
 
     # Digital ESD (U9), Mute Button (SW3), Debounce & Drivers (Mid-Center)
     "SW3": [21.6, 40.6, 90],
-    "R11": [26.8, 38.8, 0],
+    "R11": [26.8, 38.2, 0],
     "R8":  [26.8, 40.8, 0],
-    "C4":  [30.5, 41.2, 0],
+    "C4":  [31.4, 41.2, 0],
     "U9":  [36.5, 42.0, 0],
-    "R12": [34.5, 45.0, 0],
-    "R9":  [38.2, 45.0, 0],
+    "R12": [34.5, 45.2, 0],
+    "R9":  [38.4, 45.2, 0],
     "C5":  [41.8, 45.0, 0],
     "R19": [42.2, 40.4, 0],
     "C6":  [42.2, 42.6, 0],
@@ -162,7 +162,7 @@ PLACEMENT = {
     "TP2": [18.5, 34.0, 0],
     "TP3": [24.8, 34.4, 0],
     "TP4": [16.0, 34.0, 0],
-    "TP5": [29.2, 24.4, 0],
+    "TP5": [18.6, 22.0, 0],
     "TP6": [47.6, 21.8, 0],
     "TP7": [44.8, 21.8, 0],
     "TP8": [52.2, 2.2, 0],
@@ -177,11 +177,11 @@ LABELS = {
     "J5": {"text": "OLED", "dx": 3.8, "dy": 2.3, "size": 1.0, "sides": "F"},
     "J6": {"text": "DOOR", "dx": -1.0, "dy": -4.0, "size": 1.0, "sides": "F"},
     "J7": {"text": "BUZZ", "dx": 1.2, "dy": -2.5, "size": 1.0, "sides": "F"},
-    "J8": {"text": "MUTEJ", "dx": 5.2, "dy": 0.0, "size": 1.0, "sides": "F"},
+    "J8": {"text": "MUTEJ", "dx": 6.6, "dy": 0.0, "size": 1.0, "sides": "F"},
     "J9": {"text": "SPI2", "dx": 7.6, "dy": -2.4, "size": 1.0, "sides": "F"},
     "J10": {"text": "UART1", "dx": 3.8, "dy": -2.4, "size": 1.0, "sides": "F"},
     "J11": {"text": "1W", "dx": 0.0, "dy": -3.2, "size": 1.0, "sides": "F"},
-    "J12": {"text": "TMPR", "dx": -4.2, "dy": 0.0, "size": 1.0, "sides": "F"},
+    "J12": {"text": "TMPR", "dx": 1.27, "dy": -2.9, "size": 1.0, "sides": "F"},
     "J13": {"text": "HOOT", "dx": 3.2, "dy": -2.4, "size": 1.0, "sides": "F"},
     "SW1": {"text": "RST", "dx": -4.8, "dy": 0.0, "size": 1.0, "sides": "F"},
     "SW2": {"text": "BOOT", "dx": 0.0, "dy": 3.8, "size": 1.0, "sides": "F"},
@@ -232,6 +232,14 @@ def check_placement_fast(pcb_path):
                         if v:
                             wx, wy = tr(float(v[1]), float(v[2]))
                             xs.append(wx); ys.append(wy)
+            elif tag == "fp_circle":
+                lyr = node.find("layer")
+                if lyr and str(lyr[1]) in ("F.CrtYd", "F.Fab"):
+                    c = node.find("center"); e = node.find("end")
+                    if c and e:
+                        cx, cy = tr(float(c[1]), float(c[2]))
+                        r = math.hypot(float(e[1]) - float(c[1]), float(e[2]) - float(c[2]))
+                        xs.extend([cx - r, cx + r]); ys.extend([cy - r, cy + r])
             elif tag == "pad":
                 at = node.find("at"); sz = node.find("size")
                 if at and sz:
@@ -277,7 +285,7 @@ def main():
     run([
         sys.executable, os.path.join(SKILLS_SCRIPTS, "new_board.py"),
         NET_XML, OUT_PCB,
-        "--layers", "2",
+        "--layers", "4",
         "--outline", "80x60",
         "--origin", "100,100",
         "--corner-r", "2",
@@ -291,7 +299,7 @@ def main():
     run([
         sys.executable, os.path.join(SKILLS_SCRIPTS, "board_setup.py"),
         OUT_PRO,
-        "--stackup", "JLC-2L-1.6",
+        "--stackup", "JLC04161H-7628",
         "--rules", "jlc",
         "--class", "Power:track=0.6,clearance=0.15,via=0.8,drill=0.4",
         "--class", "RTD_Analog:track=0.25,clearance=0.15,via=0.6,drill=0.3",
@@ -300,6 +308,20 @@ def main():
         "--assign", "RTD_Analog=/RTD_FORCE_P,/RTD_IN_P,/RTD_IN_N,Net-(U2-RTDIN+),Net-(U2-RTDIN-),/RTD_AVDD,Net-(U2-BIAS),Net-(U2-ISENSOR)",
         "--assign", "USB_Diff=/USB_D_N,/USB_D_P,Net-(U6-IO1),Net-(U6-IO2)",
     ])
+
+    # Mark U1 (ESP32-S3-WROOM-1-N8R8) as DNP on PCB for JLCPCB PCBA BOM (sourced locally in India)
+    # without modifying the verified Phase 2 schematic.
+    b = Board.load(OUT_PCB)
+    u1_fp = b.footprint("U1")
+    attr = u1_fp.node.find("attr")
+    if attr is None:
+        from kicad_sexpr import Node
+        attr = Node("attr", Sym("smd"), Sym("dnp"))
+        u1_fp.node.append(attr)
+    elif "dnp" not in [str(x) for x in attr[1:]]:
+        attr.append(Sym("dnp"))
+    b.save(OUT_PCB)
+    print("Marked U1 as DNP on PCB:", u1_fp.node.find("attr"))
 
     check_placement_fast(OUT_PCB)
 

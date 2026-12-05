@@ -19,3 +19,13 @@ bom/orders/
 *.kicad_prl
 *-backups/
 __pycache__/
+
+# KiCad temp & backups
+*.lck
+*-backups/
+fp-info-cache
+.history/
+
+# Python caches
+__pycache__/
+*.py[cod]
