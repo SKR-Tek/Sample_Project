@@ -1,0 +1,410 @@
+{
+  "analyzer_type": "spice",
+  "schema_version": "1.4.0",
+  "summary": {
+    "total": 19,
+    "total_findings": 0,
+    "pass": 1,
+    "warn": 0,
+    "fail": 0,
+    "skip": 18,
+    "info": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 19
+    }
+  },
+  "findings": [],
+  "simulation_results": [
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R7",
+        "C1"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 15.92,
+        "type": "low-pass"
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice could not measure -3dB frequency",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R7_C1.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R7_C1.log",
+      "elapsed_s": 2.75,
+      "reference": "R7/C1"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R34",
+        "C14"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "RC-network"
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice could not measure -3dB frequency",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R34_C14.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R34_C14.log",
+      "elapsed_s": 0.609,
+      "reference": "R34/C14"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R35",
+        "C14"
+      ],
+      "filter_type": "RC-network",
+      "expected": {
+        "cutoff_hz": 15915.49,
+        "type": "RC-network"
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice could not measure -3dB frequency",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R35_C14.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R35_C14.log",
+      "elapsed_s": 0.574,
+      "reference": "R35/C14"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R8",
+        "C4"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 1591.55,
+        "type": "low-pass"
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice could not measure -3dB frequency",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R8_C4.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R8_C4.log",
+      "elapsed_s": 0.688,
+      "reference": "R8/C4"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R9",
+        "C5"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 1591.55,
+        "type": "low-pass"
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice could not measure -3dB frequency",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R9_C5.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R9_C5.log",
+      "elapsed_s": 0.616,
+      "reference": "R9/C5"
+    },
+    {
+      "subcircuit_type": "rc_filter",
+      "components": [
+        "R19",
+        "C6"
+      ],
+      "filter_type": "low-pass",
+      "expected": {
+        "cutoff_hz": 159.15,
+        "type": "low-pass"
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice could not measure -3dB frequency",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R19_C6.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\rc-filter_R19_C6.log",
+      "elapsed_s": 0.643,
+      "reference": "R19/C6"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R2",
+        "R3"
+      ],
+      "expected": {
+        "ratio": 0.6
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice operating point failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\voltage-divider_R2_R3.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\voltage-divider_R2_R3.log",
+      "elapsed_s": 0.56,
+      "reference": "R2/R3"
+    },
+    {
+      "subcircuit_type": "voltage_divider",
+      "components": [
+        "R4",
+        "R5"
+      ],
+      "expected": {
+        "ratio": 0.5
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice operating point failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\voltage-divider_R4_R5.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\voltage-divider_R4_R5.log",
+      "elapsed_s": 0.559,
+      "reference": "R4/R5"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q2"
+      ],
+      "transistor_type": "mosfet",
+      "value": "AO3400A",
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "skip",
+      "note": "ngspice DC sweep measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\transistor-circuit_Q2.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\transistor-circuit_Q2.log",
+      "elapsed_s": 0.587,
+      "reference": "Q2"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q3"
+      ],
+      "status": "skip",
+      "note": "Simulation failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\transistor-circuit_Q3.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\transistor-circuit_Q3.log",
+      "elapsed_s": 0.622,
+      "reference": "Q3"
+    },
+    {
+      "subcircuit_type": "transistor_circuit",
+      "components": [
+        "Q4"
+      ],
+      "transistor_type": "mosfet",
+      "value": "AO3400A",
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic NMOS model \u2014 real threshold depends on part",
+      "status": "skip",
+      "note": "ngspice DC sweep measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\transistor-circuit_Q4.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\transistor-circuit_Q4.log",
+      "elapsed_s": 0.613,
+      "reference": "Q4"
+    },
+    {
+      "subcircuit_type": "protection_device",
+      "components": [
+        "D4"
+      ],
+      "device_type": "diode",
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic diode model \u2014 real TVS has specific clamping characteristics",
+      "status": "pass",
+      "note": "Protection diode present \u2014 clamping voltage requires manufacturer model for accurate measurement",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\protection-device_idx1.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\protection-device_idx1.log",
+      "elapsed_s": 0.638,
+      "reference": "D4"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C16",
+        "C10"
+      ],
+      "rail": "RTD_AVDD",
+      "cap_count": 2,
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "skip",
+      "note": "ngspice impedance measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C16_C10.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C16_C10.log",
+      "elapsed_s": 0.705,
+      "reference": "C16/C10"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C20",
+        "C21",
+        "C8",
+        "C9",
+        "C11"
+      ],
+      "rail": "+3V3",
+      "cap_count": 6,
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "skip",
+      "note": "ngspice impedance measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C20_C21_C8_C9_C11.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C20_C21_C8_C9_C11.log",
+      "elapsed_s": 0.587,
+      "reference": "C20/C21/C8/C9/C11"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C12"
+      ],
+      "rail": "CR2032_VBAT",
+      "cap_count": 1,
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "skip",
+      "note": "ngspice impedance measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C12.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C12.log",
+      "elapsed_s": 0.626,
+      "reference": "C12"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C22",
+        "C19",
+        "C15"
+      ],
+      "rail": "VSYS",
+      "cap_count": 3,
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "skip",
+      "note": "ngspice impedance measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C22_C19_C15.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C22_C19_C15.log",
+      "elapsed_s": 0.691,
+      "reference": "C22/C19/C15"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C18"
+      ],
+      "rail": "VBAT",
+      "cap_count": 1,
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "skip",
+      "note": "ngspice impedance measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C18.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C18.log",
+      "elapsed_s": 0.763,
+      "reference": "C18"
+    },
+    {
+      "subcircuit_type": "decoupling",
+      "components": [
+        "C3"
+      ],
+      "rail": "VBAT_ADC",
+      "cap_count": 1,
+      "expected": {},
+      "simulated": {},
+      "delta": {},
+      "model_note": "generic ESR + parasitic L from self-resonant frequency",
+      "status": "skip",
+      "note": "ngspice impedance measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C3.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\decoupling_C3.log",
+      "elapsed_s": 0.833,
+      "reference": "C3"
+    },
+    {
+      "subcircuit_type": "inrush",
+      "components": [
+        "C20",
+        "C21",
+        "C8",
+        "C9",
+        "C11"
+      ],
+      "regulator": "U4",
+      "expected": {
+        "estimated_inrush_A": 0.293
+      },
+      "simulated": {},
+      "delta": {},
+      "status": "skip",
+      "note": "ngspice transient measurement failed",
+      "cir_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\inrush_idx0.cir",
+      "log_file": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_\\inrush_idx0.log",
+      "elapsed_s": 0.722,
+      "reference": "C20/C21/C8/C9/C11"
+    }
+  ],
+  "diagnostics": [
+    {
+      "source": "simulate_subcircuits.run",
+      "exception": "RuntimeError",
+      "message": "transistor-circuit_Q3.cir: simulator exited with an error",
+      "effect": "simulation skipped"
+    }
+  ],
+  "trust_summary": {
+    "total_findings": 0,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": null
+  },
+  "workdir": "C:\\Users\\shrir\\AppData\\Local\\Temp\\spice_sim_mo1gr5q_",
+  "total_elapsed_s": 14.387,
+  "simulator": null,
+  "ngspice": null
+}

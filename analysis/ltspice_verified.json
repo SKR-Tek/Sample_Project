@@ -1,0 +1,39 @@
+{
+  "mains_sense_dc_and_clamp": [
+    "v_ms_5v0: v(ms)=3.01902 at 5",
+    "i_d2_5v0: i(d2)=-3.16986e-006 at 5",
+    "v_ms_5v5: v(ms)=3.3 at 5.5",
+    "v_ms_6v5: v(ms)=3.39276 at 6.5",
+    "i_d2_6v5: i(d2)=8.45409e-005 at 6.5",
+    "Total elapsed time: 0.032 seconds.",
+    "Matrix Compiler1: 146 bytes object code size",
+    "Matrix Compiler2: 380 bytes object code size"
+  ],
+  "vbat_adc": [
+    "v_adc_3v4: v(adc)=1.7 at 3.4",
+    "v_adc_4v2: v(adc)=2.1 at 4.2",
+    "i_bleed_4v2: i(r4)=2.1e-005 at 4.2",
+    "Total elapsed time: 0.053 seconds.",
+    "Matrix Compiler1: 50 bytes object code size",
+    "Matrix Compiler2: 175 bytes object code size"
+  ],
+  "esp_en_rc": [
+    "t_vih: v(en)=2.475 AT 0.0138726",
+    "v_10ms: v(en)=2.0845 at 0.01",
+    "Total elapsed time: 0.037 seconds.",
+    "Matrix Compiler1:       3 opcodes  0.0/[0.0]/0.0",
+    "Matrix Compiler2: 175 bytes object code size  0.0/0.0/[0.0]"
+  ],
+  "pt100_diff_lpf": [
+    "fc_diff: mag(v(p_f)-v(n_f))=0.707107 AT 7957.82",
+    "Total elapsed time: 0.027 seconds."
+  ],
+  "door_reed_debounce": [
+    "fc_door: mag(v(gpio))=0.707107 AT 1591.58",
+    "Total elapsed time: 0.020 seconds."
+  ],
+  "tamper_debounce": [
+    "fc_tamper: mag(v(gpio))=0.707107 AT 159.158",
+    "Total elapsed time: 0.030 seconds."
+  ]
+}
