@@ -1,0 +1,1260 @@
+{
+  "analyzer_type": "gerber",
+  "schema_version": "1.4.0",
+  "directory": "analysis/gerbers_p4/",
+  "generator": "Pcbnew 10.0.1",
+  "layer_count": 4,
+  "board_dimensions": {
+    "width_mm": 80.1,
+    "height_mm": 60.1,
+    "area_mm2": 4814.0,
+    "source": "gbrjob"
+  },
+  "statistics": {
+    "gerber_files": 11,
+    "drill_files": 2,
+    "total_holes": 630,
+    "total_flashes": 3956,
+    "total_draws": 60437
+  },
+  "completeness": {
+    "found_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS",
+      "In1.Cu",
+      "In2.Cu"
+    ],
+    "expected_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS",
+      "In1.Cu",
+      "In2.Cu"
+    ],
+    "missing": [],
+    "extra": [],
+    "has_pth_drill": true,
+    "has_npth_drill": true,
+    "complete": true,
+    "source": "gbrjob"
+  },
+  "alignment": {
+    "aligned": true,
+    "issues": [],
+    "layer_extents": {
+      "B.Cu": {
+        "width": 79.399,
+        "height": 59.399
+      },
+      "B.Mask": {
+        "width": 72.0,
+        "height": 52.65
+      },
+      "B.Paste": {
+        "width": 0,
+        "height": 0
+      },
+      "B.SilkS": {
+        "width": 74.333,
+        "height": 52.65
+      },
+      "Edge.Cuts": {
+        "width": 80.0,
+        "height": 60.0
+      },
+      "F.Cu": {
+        "width": 76.0,
+        "height": 58.81
+      },
+      "F.Mask": {
+        "width": 72.0,
+        "height": 55.16
+      },
+      "F.Paste": {
+        "width": 62.288,
+        "height": 52.51
+      },
+      "F.SilkS": {
+        "width": 79.06,
+        "height": 59.275
+      },
+      "In1.Cu": {
+        "width": 79.399,
+        "height": 59.399
+      },
+      "In2.Cu": {
+        "width": 79.399,
+        "height": 59.399
+      },
+      "drill_NPTH": {
+        "width": 5.78,
+        "height": 0.0
+      },
+      "drill_PTH": {
+        "width": 76.0,
+        "height": 58.4
+      }
+    }
+  },
+  "drill_classification": {
+    "vias": {
+      "count": 582,
+      "tools": [
+        {
+          "diameter_mm": 0.2,
+          "count": 250
+        },
+        {
+          "diameter_mm": 0.3,
+          "count": 332
+        }
+      ]
+    },
+    "component_holes": {
+      "count": 48,
+      "tools": [
+        {
+          "diameter_mm": 0.6,
+          "count": 4
+        },
+        {
+          "diameter_mm": 0.65,
+          "count": 2,
+          "type": "NPTH"
+        },
+        {
+          "diameter_mm": 1.0,
+          "count": 30
+        },
+        {
+          "diameter_mm": 1.2,
+          "count": 5
+        },
+        {
+          "diameter_mm": 1.5,
+          "count": 2
+        },
+        {
+          "diameter_mm": 2.8,
+          "count": 1
+        },
+        {
+          "diameter_mm": 3.2,
+          "count": 4
+        }
+      ]
+    },
+    "mounting_holes": {
+      "count": 0,
+      "tools": []
+    },
+    "classification_method": "x2_attributes"
+  },
+  "pad_summary": {
+    "smd_apertures": 310,
+    "via_apertures": 2328,
+    "heatsink_apertures": 7,
+    "tht_holes": 48,
+    "smd_source": "x2_aperture_function",
+    "smd_ratio": 0.87
+  },
+  "trace_widths": {
+    "unique_widths_mm": [
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.8
+    ],
+    "min_trace_mm": 0.16,
+    "max_trace_mm": 0.8,
+    "width_count": 12,
+    "min_feature_mm": 0.15
+  },
+  "component_analysis": {
+    "total_unique": 116,
+    "front_side": 116,
+    "back_side": 0,
+    "component_refs": [
+      "BT1",
+      "C1",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8",
+      "D9",
+      "FB1",
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "J1",
+      "J10",
+      "J11",
+      "J12",
+      "J13",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J7",
+      "J8",
+      "J9",
+      "LED1",
+      "LED2",
+      "LED3",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "R1",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R2",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
+      "R28",
+      "R29",
+      "R3",
+      "R30",
+      "R31",
+      "R32",
+      "R33",
+      "R34",
+      "R35",
+      "R36",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "SW1",
+      "SW2",
+      "SW3",
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "TP5",
+      "TP6",
+      "TP7",
+      "TP8",
+      "TP9",
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6",
+      "U7",
+      "U8",
+      "U9"
+    ],
+    "has_x2_data": true,
+    "pads_per_component": {
+      "BT1": 2,
+      "C1": 2,
+      "C10": 2,
+      "C11": 2,
+      "C12": 2,
+      "C13": 2,
+      "C14": 2,
+      "C15": 2,
+      "C16": 2,
+      "C17": 2,
+      "C18": 2,
+      "C19": 2,
+      "C2": 2,
+      "C20": 2,
+      "C21": 2,
+      "C22": 2,
+      "C23": 2,
+      "C24": 2,
+      "C3": 2,
+      "C4": 2,
+      "C5": 2,
+      "C6": 2,
+      "C7": 2,
+      "C8": 2,
+      "C9": 2,
+      "D1": 2,
+      "D2": 2,
+      "D3": 2,
+      "D4": 2,
+      "D5": 2,
+      "D6": 2,
+      "D7": 2,
+      "D8": 2,
+      "D9": 2,
+      "FB1": 2,
+      "H1": 1,
+      "H2": 1,
+      "H3": 1,
+      "H4": 1,
+      "J1": 2,
+      "J10": 4,
+      "J11": 3,
+      "J12": 2,
+      "J13": 2,
+      "J2": 2,
+      "J3": 22,
+      "J4": 3,
+      "J5": 4,
+      "J6": 2,
+      "J7": 2,
+      "J8": 2,
+      "J9": 7,
+      "LED1": 2,
+      "LED2": 2,
+      "LED3": 2,
+      "Q1": 3,
+      "Q2": 3,
+      "Q3": 3,
+      "Q4": 3,
+      "R1": 2,
+      "R10": 2,
+      "R11": 2,
+      "R12": 2,
+      "R13": 2,
+      "R14": 2,
+      "R15": 2,
+      "R16": 2,
+      "R17": 2,
+      "R18": 2,
+      "R19": 2,
+      "R2": 2,
+      "R20": 2,
+      "R21": 2,
+      "R22": 2,
+      "R23": 2,
+      "R24": 2,
+      "R25": 2,
+      "R26": 2,
+      "R27": 2,
+      "R28": 2,
+      "R29": 2,
+      "R3": 2,
+      "R30": 2,
+      "R31": 2,
+      "R32": 2,
+      "R33": 2,
+      "R34": 2,
+      "R35": 2,
+      "R36": 2,
+      "R4": 2,
+      "R5": 2,
+      "R6": 2,
+      "R7": 2,
+      "R8": 2,
+      "R9": 2,
+      "SW1": 4,
+      "SW2": 4,
+      "SW3": 4,
+      "TP1": 1,
+      "TP2": 1,
+      "TP3": 1,
+      "TP4": 1,
+      "TP5": 1,
+      "TP6": 1,
+      "TP7": 1,
+      "TP8": 1,
+      "TP9": 1,
+      "U1": 44,
+      "U2": 24,
+      "U3": 16,
+      "U4": 5,
+      "U5": 12,
+      "U6": 6,
+      "U7": 6,
+      "U8": 8,
+      "U9": 6
+    },
+    "total_pads": 369
+  },
+  "net_analysis": {
+    "total_unique": 78,
+    "named_nets": 44,
+    "unnamed_nets": 34,
+    "power_nets": [
+      "+3V3",
+      "GND"
+    ],
+    "signal_nets": [
+      "/BUZZER_PWM",
+      "/CHG_STAT",
+      "/CHG_STDBY",
+      "/CR2032_VBAT",
+      "/DOOR_REED",
+      "/DOOR_REED_EXT",
+      "/ESP_BOOT",
+      "/ESP_EN",
+      "/FLASH_CS",
+      "/HOOTER_PWM",
+      "/I2C_SCL",
+      "/I2C_SDA",
+      "/LED_ALARM",
+      "/LED_NET",
+      "/MAINS_SENSE",
+      "/MUTE_BTN",
+      "/MUTE_BTN_EXT",
+      "/ONEWIRE_IO",
+      "/RTC_INT",
+      "/RTD2_CS",
+      "/RTD2_DRDY",
+      "/RTD_AVDD",
+      "/RTD_CS",
+      "/RTD_DRDY",
+      "/RTD_FORCE_P",
+      "/RTD_IN_N",
+      "/RTD_IN_P",
+      "/SPI_CLK",
+      "/SPI_MISO",
+      "/SPI_MOSI",
+      "/TAMPER_SW",
+      "/UART0_RX",
+      "/UART0_TX",
+      "/UART1_RX",
+      "/UART1_TX",
+      "/USB_D_N",
+      "/USB_D_P",
+      "/USB_VBUS",
+      "/VBAT",
+      "/VBAT_ADC",
+      "/VSYS",
+      "/V_5V_IN"
+    ],
+    "total_pins": 349
+  },
+  "gerbers": [
+    {
+      "filename": "Gemini_project-B_Cu.gbl",
+      "layer_type": "B.Cu",
+      "units": "mm",
+      "aperture_count": 25,
+      "flash_count": 628,
+      "draw_count": 11391,
+      "region_count": 15,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:52+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L4,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 14,
+          "HeatsinkPad": 1,
+          "ViaPad": 2,
+          "Conductor": 8
+        },
+        "by_function_flashes": {
+          "ComponentPad": 45,
+          "HeatsinkPad": 1,
+          "ViaPad": 582,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.2,
+          0.22,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45,
+          0.5
+        ],
+        "min_feature_mm": 0.2
+      },
+      "x2_component_count": 19,
+      "x2_net_count": 47,
+      "x2_pin_count": 43
+    },
+    {
+      "filename": "Gemini_project-B_Mask.gbs",
+      "layer_type": "B.Mask",
+      "units": "mm",
+      "aperture_count": 16,
+      "flash_count": 48,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:53+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Bot",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.5
+      },
+      "x2_component_count": 19,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Gemini_project-B_Paste.gbp",
+      "layer_type": "B.Paste",
+      "units": "mm",
+      "aperture_count": 0,
+      "flash_count": 0,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:52+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Bot",
+        "FilePolarity": "Positive"
+      }
+    },
+    {
+      "filename": "Gemini_project-B_Silkscreen.gbo",
+      "layer_type": "B.SilkS",
+      "units": "mm",
+      "aperture_count": 17,
+      "flash_count": 48,
+      "draw_count": 81,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:53+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Bot",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 19,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Gemini_project-Edge_Cuts.gm1",
+      "layer_type": "Edge.Cuts",
+      "units": "mm",
+      "aperture_count": 1,
+      "flash_count": 0,
+      "draw_count": 8,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:53+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Profile,NP"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "Profile": 1
+        },
+        "by_function_flashes": {
+          "Profile": 0
+        },
+        "min_feature_mm": 0.1
+      }
+    },
+    {
+      "filename": "Gemini_project-F_Cu.gtl",
+      "layer_type": "F.Cu",
+      "units": "mm",
+      "aperture_count": 61,
+      "flash_count": 941,
+      "draw_count": 2070,
+      "region_count": 3,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:52+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L1,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "SMDPad": 29,
+          "ComponentPad": 14,
+          "HeatsinkPad": 4,
+          "ViaPad": 2,
+          "Conductor": 12
+        },
+        "by_function_flashes": {
+          "SMDPad": 310,
+          "ComponentPad": 45,
+          "HeatsinkPad": 4,
+          "ViaPad": 582,
+          "Conductor": 0
+        },
+        "conductor_widths_mm": [
+          0.16,
+          0.18,
+          0.2,
+          0.22,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45,
+          0.5,
+          0.6,
+          0.8
+        ],
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 116,
+      "x2_net_count": 78,
+      "x2_pin_count": 349
+    },
+    {
+      "filename": "Gemini_project-F_Mask.gts",
+      "layer_type": "F.Mask",
+      "units": "mm",
+      "aperture_count": 48,
+      "flash_count": 361,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:53+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Soldermask,Top",
+        "FilePolarity": "Negative"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 116,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Gemini_project-F_Paste.gtp",
+      "layer_type": "F.Paste",
+      "units": "mm",
+      "aperture_count": 32,
+      "flash_count": 313,
+      "draw_count": 0,
+      "region_count": 0,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:52+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Paste,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.15
+      },
+      "x2_component_count": 90,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Gemini_project-F_Silkscreen.gto",
+      "layer_type": "F.SilkS",
+      "units": "mm",
+      "aperture_count": 50,
+      "flash_count": 361,
+      "draw_count": 1224,
+      "region_count": 15,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:52+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Legend,Top",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "min_feature_mm": 0.12
+      },
+      "x2_component_count": 116,
+      "x2_net_count": 0,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Gemini_project-In1_Cu.g1",
+      "layer_type": "In1.Cu",
+      "units": "mm",
+      "aperture_count": 17,
+      "flash_count": 628,
+      "draw_count": 14380,
+      "region_count": 1,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:52+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L2,Inr",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 14,
+          "HeatsinkPad": 1,
+          "ViaPad": 2
+        },
+        "by_function_flashes": {
+          "ComponentPad": 45,
+          "HeatsinkPad": 1,
+          "ViaPad": 582
+        },
+        "min_feature_mm": 0.45
+      },
+      "x2_component_count": 19,
+      "x2_net_count": 47,
+      "x2_pin_count": 0
+    },
+    {
+      "filename": "Gemini_project-In2_Cu.g2",
+      "layer_type": "In2.Cu",
+      "units": "mm",
+      "aperture_count": 17,
+      "flash_count": 628,
+      "draw_count": 31283,
+      "region_count": 76,
+      "x2_attributes": {
+        "GenerationSoftware": "KiCad,Pcbnew,10.0.1",
+        "CreationDate": "2026-12-05T23:40:52+05:30",
+        "ProjectId": "Gemini_project,47656d69-6e69-45f7-9072-6f6a6563742e,rev?",
+        "SameCoordinates": "Original",
+        "FileFunction": "Copper,L3,Inr",
+        "FilePolarity": "Positive"
+      },
+      "aperture_analysis": {
+        "by_function": {
+          "ComponentPad": 14,
+          "HeatsinkPad": 1,
+          "ViaPad": 2
+        },
+        "by_function_flashes": {
+          "ComponentPad": 45,
+          "HeatsinkPad": 1,
+          "ViaPad": 582
+        },
+        "min_feature_mm": 0.45
+      },
+      "x2_component_count": 19,
+      "x2_net_count": 47,
+      "x2_pin_count": 0
+    }
+  ],
+  "drills": [
+    {
+      "filename": "Gemini_project-NPTH.drl",
+      "type": "NPTH",
+      "units": "mm",
+      "hole_count": 2,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.65,
+          "hole_count": 2,
+          "aper_function": "NonPlated,NPTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        4
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-05T23:40:53+05:30",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
+        "FileFunction": "NonPlated,1,4,NPTH"
+      }
+    },
+    {
+      "filename": "Gemini_project-PTH.drl",
+      "type": "PTH",
+      "units": "mm",
+      "hole_count": 628,
+      "tools": {
+        "T1": {
+          "diameter_mm": 0.2,
+          "hole_count": 250,
+          "aper_function": "Plated,PTH,ViaDrill"
+        },
+        "T2": {
+          "diameter_mm": 0.3,
+          "hole_count": 332,
+          "aper_function": "Plated,PTH,ViaDrill"
+        },
+        "T3": {
+          "diameter_mm": 0.6,
+          "hole_count": 4,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T4": {
+          "diameter_mm": 1.0,
+          "hole_count": 30,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T5": {
+          "diameter_mm": 1.2,
+          "hole_count": 5,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T6": {
+          "diameter_mm": 1.5,
+          "hole_count": 2,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T7": {
+          "diameter_mm": 2.8,
+          "hole_count": 1,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        },
+        "T8": {
+          "diameter_mm": 3.2,
+          "hole_count": 4,
+          "aper_function": "Plated,PTH,ComponentDrill"
+        }
+      },
+      "layer_span": [
+        1,
+        4
+      ],
+      "x2_attributes": {
+        "CreationDate": "2026-12-05T23:40:53+05:30",
+        "GenerationSoftware": "Kicad,Pcbnew,10.0.1",
+        "FileFunction": "Plated,1,4,PTH"
+      }
+    }
+  ],
+  "drill_tools": {
+    "0.65mm": {
+      "diameter_mm": 0.65,
+      "count": 2,
+      "type": "NPTH"
+    },
+    "0.2mm": {
+      "diameter_mm": 0.2,
+      "count": 250,
+      "type": "PTH"
+    },
+    "0.3mm": {
+      "diameter_mm": 0.3,
+      "count": 332,
+      "type": "PTH"
+    },
+    "0.6mm": {
+      "diameter_mm": 0.6,
+      "count": 4,
+      "type": "PTH"
+    },
+    "1.0mm": {
+      "diameter_mm": 1.0,
+      "count": 30,
+      "type": "PTH"
+    },
+    "1.2mm": {
+      "diameter_mm": 1.2,
+      "count": 5,
+      "type": "PTH"
+    },
+    "1.5mm": {
+      "diameter_mm": 1.5,
+      "count": 2,
+      "type": "PTH"
+    },
+    "2.8mm": {
+      "diameter_mm": 2.8,
+      "count": 1,
+      "type": "PTH"
+    },
+    "3.2mm": {
+      "diameter_mm": 3.2,
+      "count": 4,
+      "type": "PTH"
+    }
+  },
+  "job_file": {
+    "generator": "Pcbnew 10.0.1",
+    "vendor": "KiCad",
+    "creation_date": "2026-12-05T23:40:53+05:30",
+    "board_width_mm": 80.1,
+    "board_height_mm": 60.1,
+    "layer_count": 4,
+    "board_thickness_mm": 1.6062,
+    "finish": "None",
+    "project_name": "Gemini_project",
+    "design_rules": [
+      {
+        "layers": "Outer",
+        "PadToPad": 0.15,
+        "PadToTrack": 0.15,
+        "TrackToTrack": 0.15,
+        "MinLineWidth": 0.16,
+        "TrackToRegion": 0.2,
+        "RegionToRegion": 0.2
+      },
+      {
+        "layers": "Inner",
+        "PadToPad": 0.0,
+        "PadToTrack": 0.0,
+        "TrackToTrack": 0.15,
+        "TrackToRegion": 0.15,
+        "RegionToRegion": 0.15
+      }
+    ],
+    "expected_files": [
+      {
+        "path": "Gemini_project-F_Cu.gtl",
+        "function": "Copper,L1,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-In1_Cu.g1",
+        "function": "Copper,L2,Inr",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-In2_Cu.g2",
+        "function": "Copper,L3,Inr",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-B_Cu.gbl",
+        "function": "Copper,L4,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-F_Paste.gtp",
+        "function": "SolderPaste,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-B_Paste.gbp",
+        "function": "SolderPaste,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-F_Silkscreen.gto",
+        "function": "Legend,Top",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-B_Silkscreen.gbo",
+        "function": "Legend,Bot",
+        "polarity": "Positive"
+      },
+      {
+        "path": "Gemini_project-F_Mask.gts",
+        "function": "SolderMask,Top",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Gemini_project-B_Mask.gbs",
+        "function": "SolderMask,Bot",
+        "polarity": "Negative"
+      },
+      {
+        "path": "Gemini_project-Edge_Cuts.gm1",
+        "function": "Profile",
+        "polarity": "Positive"
+      }
+    ],
+    "stackup": [
+      {
+        "type": "Legend",
+        "name": "Top Silk Screen"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Top Solder Paste"
+      },
+      {
+        "type": "SolderMask",
+        "name": "Top Solder Mask",
+        "thickness_mm": 0.01,
+        "material": "LPI"
+      },
+      {
+        "type": "Copper",
+        "name": "F.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "Dielectric",
+        "name": "F.Cu/In1.Cu",
+        "thickness_mm": 0.2104,
+        "material": "7628"
+      },
+      {
+        "type": "Copper",
+        "name": "In1.Cu",
+        "thickness_mm": 0.0152
+      },
+      {
+        "type": "Dielectric",
+        "name": "In1.Cu/In2.Cu",
+        "thickness_mm": 1.065,
+        "material": "FR4"
+      },
+      {
+        "type": "Copper",
+        "name": "In2.Cu",
+        "thickness_mm": 0.0152
+      },
+      {
+        "type": "Dielectric",
+        "name": "In2.Cu/B.Cu",
+        "thickness_mm": 0.2104,
+        "material": "7628"
+      },
+      {
+        "type": "Copper",
+        "name": "B.Cu",
+        "thickness_mm": 0.035
+      },
+      {
+        "type": "SolderMask",
+        "name": "Bottom Solder Mask",
+        "thickness_mm": 0.01,
+        "material": "LPI"
+      },
+      {
+        "type": "SolderPaste",
+        "name": "Bottom Solder Paste"
+      },
+      {
+        "type": "Legend",
+        "name": "Bottom Silk Screen"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "F paste layer: 313 flashes vs 941 copper (33%)",
+      "description": "F-side paste layer has significantly fewer flashes (313) than copper layer (941). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:ea7ee1118671"
+    }
+  ],
+  "assessments": [],
+  "summary": {
+    "total_findings": 1,
+    "by_severity": {
+      "error": 0,
+      "warning": 1,
+      "info": 0
+    }
+  },
+  "trust_summary": {
+    "total_findings": 1,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 1,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 1,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "inputs": {
+    "source_files": [
+      "analysis\\gerbers_p4\\Gemini_project-B_Cu.gbl",
+      "analysis\\gerbers_p4\\Gemini_project-B_Mask.gbs",
+      "analysis\\gerbers_p4\\Gemini_project-B_Paste.gbp",
+      "analysis\\gerbers_p4\\Gemini_project-B_Silkscreen.gbo",
+      "analysis\\gerbers_p4\\Gemini_project-Edge_Cuts.gm1",
+      "analysis\\gerbers_p4\\Gemini_project-F_Cu.gtl",
+      "analysis\\gerbers_p4\\Gemini_project-F_Mask.gts",
+      "analysis\\gerbers_p4\\Gemini_project-F_Paste.gtp",
+      "analysis\\gerbers_p4\\Gemini_project-F_Silkscreen.gto",
+      "analysis\\gerbers_p4\\Gemini_project-In1_Cu.g1",
+      "analysis\\gerbers_p4\\Gemini_project-In2_Cu.g2",
+      "analysis\\gerbers_p4\\Gemini_project-job.gbrjob",
+      "analysis\\gerbers_p4\\Gemini_project-NPTH.drl",
+      "analysis\\gerbers_p4\\Gemini_project-PTH.drl"
+    ],
+    "source_hashes": {
+      "analysis\\gerbers_p4\\Gemini_project-B_Cu.gbl": "99539890a882149f09a3d14e01b50a8a934a741214fe4d924e8fa0fa1b592bfb",
+      "analysis\\gerbers_p4\\Gemini_project-B_Mask.gbs": "f942d059a4e973eda7f16427ac61b2d06ca93a9b229d44e9556d1767d7b5a0a5",
+      "analysis\\gerbers_p4\\Gemini_project-B_Paste.gbp": "5faf031f7d0a0e66de0e13b415f3b5b79c2e0ac82fdc89f73512648587603935",
+      "analysis\\gerbers_p4\\Gemini_project-B_Silkscreen.gbo": "512bd97cf6c5be73917fbe578be0978271e75fad3db43dff49575f4ebd1dce2d",
+      "analysis\\gerbers_p4\\Gemini_project-Edge_Cuts.gm1": "6897063c5a861e3e04788ad2143eee5a6617f6bc0d2a3f6981875d81dfc697b9",
+      "analysis\\gerbers_p4\\Gemini_project-F_Cu.gtl": "47487812f12769b37a1f8e8663cb0b609793ff63401ab2975f1eb9aaab525408",
+      "analysis\\gerbers_p4\\Gemini_project-F_Mask.gts": "8b4932bcab67214464e4320197e2dfe2df49a2dca75018fb86414da79ed9b43d",
+      "analysis\\gerbers_p4\\Gemini_project-F_Paste.gtp": "b2c46c560eada0c5151a99139afd550087af778503b4f07ffef1cba05e3ebb6a",
+      "analysis\\gerbers_p4\\Gemini_project-F_Silkscreen.gto": "cfde3b9e4103adf77c6c4bd9456df1eae2e75e944791bfb41c576cd4c6f7928d",
+      "analysis\\gerbers_p4\\Gemini_project-In1_Cu.g1": "c2780c3ef45a1c0209b4f767affabd5df65d050d82c9389ce3c77774bd3e75a9",
+      "analysis\\gerbers_p4\\Gemini_project-In2_Cu.g2": "a978101004c887b09a731240498110431e123f2c7f0a665e425fcd5494751980",
+      "analysis\\gerbers_p4\\Gemini_project-job.gbrjob": "1fb74e3d011fc9f551c8427efe01c49b50cd499c507b23a71c768885c13d9230",
+      "analysis\\gerbers_p4\\Gemini_project-NPTH.drl": "fa00b824c48fedd4bbaf600ad4e22e99a17b30a5b3a77ba219ea2128396e2683",
+      "analysis\\gerbers_p4\\Gemini_project-PTH.drl": "90f1421b8129bb051813691f3c3880264b42cced44964236f7f37ee790de019b"
+    },
+    "run_id": "20261204T153304Z-349c08",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "audience_summary": {
+    "designer": {
+      "total_findings": 1,
+      "by_severity": {
+        "error": 0,
+        "warning": 1,
+        "info": 0
+      },
+      "by_category": {
+        "gerber_completeness": 1
+      },
+      "top_issues": [
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "F paste layer: 313 flashes vs 941 copper (33%)",
+          "description": "F-side paste layer has significantly fewer flashes (313) than copper layer (941). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:ea7ee1118671"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 1,
+      "by_category": {
+        "gerber_completeness": 1
+      },
+      "top_issues": [
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "F paste layer: 313 flashes vs 941 copper (33%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 1,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "pass",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "1 warning across 1 category."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261204T153304Z-349c08"
+  }
+}

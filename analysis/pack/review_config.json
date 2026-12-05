@@ -1,0 +1,144 @@
+{
+  "_comment": "Complete engineering review config for Gemini_project (Cold-Chain Compliance Auditor V1, 4-layer 80x60mm JLC04161H-7628). Sources: ARCHITECTURE.md and datasheets/*.pdf.",
+  "ground_nets": ["GND"],
+  "net_classes": [
+    {"match": "^(/USB_D_[PN]|Net-\\(U6-IO[12]\\))$", "class": "usb"},
+    {"match": "^/SPI_", "class": "spi"},
+    {"match": "^/I2C_S(DA|CL)$", "class": "i2c"},
+    {"match": "^(/RTD_FORCE_P|/RTD_IN_[PN]|/RTD_AVDD|Net-\\(U2-(BIAS|ISENSOR|RTDIN[+-])\\))$", "class": "analog"},
+    {"match": "^(\\+3V3|/(V_5V_IN|VSYS|VBAT|USB_VBUS|CR2032_VBAT|VBUS))$", "class": "power"},
+    {"match": "^(/DOOR_REED_EXT|/MUTE_BTN_EXT|/ONEWIRE_IO|/RTD2_CS|/RTD2_DRDY|/TAMPER_SW|/UART1_(TX|RX)|Net-\\(D[458]-A1?\\)|Net-\\(J3-CC[12]\\))$", "class": "slow_ext"}
+  ],
+  "fast_classes": ["usb", "spi"],
+  "diff_pairs": [
+    {"nets": ["/USB_D_P", "/USB_D_N"], "target_ohm": 90}
+  ],
+  "rail_voltages": {
+    "/V_5V_IN": 4.96,
+    "/USB_VBUS": 5.0,
+    "/VSYS": 4.62,
+    "/VBAT": 4.2,
+    "+3V3": 3.3,
+    "/RTD_AVDD": 3.3,
+    "/CR2032_VBAT": 3.0
+  },
+  "power_runs": [
+    {
+      "name": "v5_in_rail",
+      "net": "/V_5V_IN",
+      "title": "Q3 reverse-polarity FET drain to D1 OR-diode and U5 TP4056 charger (0.95 A total)",
+      "source": ["Q3:2"],
+      "sinks": [["D1:2", 0.45], ["U5:4", 0.50]],
+      "h": 0.2
+    },
+    {
+      "name": "vsys_from_5v",
+      "net": "/VSYS",
+      "title": "D1 SS34 cathode to TLV75733 LDO U4 and J7/J13 alarm outputs (0.58 A total)",
+      "source": ["D1:1"],
+      "sinks": [["U4:1", 0.45], ["J7:1", 0.05], ["J13:1", 0.08]],
+      "h": 0.2
+    },
+    {
+      "name": "vbat_charge",
+      "net": "/VBAT",
+      "title": "U5 TP4056 BAT pin to J2 18650 connector (0.50 A charging)",
+      "source": ["U5:5"],
+      "sinks": [["J2:1", 0.50]],
+      "h": 0.2
+    },
+    {
+      "name": "vbat_backup",
+      "net": "/VBAT",
+      "title": "J2 18650 battery to Q1 load-share FET drain (0.55 A backup discharge)",
+      "source": ["J2:1"],
+      "sinks": [["Q1:3", 0.55]],
+      "h": 0.2
+    },
+    {
+      "name": "p3v3_rail",
+      "net": "+3V3",
+      "title": "U4 TLV75733 output to ESP32-S3 U1, W25Q128 U8, DS3231SN U3, FB1/MAX31865 U2, and headers (0.43 A)",
+      "source": ["U4:5"],
+      "sinks": [["U1:2", 0.35], ["U8:8", 0.025], ["U3:2", 0.001], ["U2:19", 0.002], ["FB1:2", 0.003], ["J5:2", 0.05]],
+      "h": 0.2
+    },
+    {
+      "name": "gnd_return",
+      "net": "GND",
+      "title": "Solid In1.Cu/B.Cu ground return from active loads and low-side FETs to J1 terminal",
+      "source": ["J1:2"],
+      "sinks": [["U1:41", -0.35], ["U4:2", -0.001], ["U5:9", -0.05], ["Q2:2", -0.05], ["Q4:2", -0.08], ["U2:21", -0.003]],
+      "region": [100, 100, 180, 160],
+      "h": 0.25
+    }
+  ],
+  "thermal": {
+    "ambient_C": 40,
+    "h_W_m2K": "enclosed",
+    "board_T_max_C": 85,
+    "corners": {
+      "mains_avg_duty": {
+        "title": "5 V external input, 500 mA CC 18650 charging + 10% Wi-Fi TX telemetry duty (nominal mission)",
+        "currents": {"I_5v": 0.62, "I_chg": 0.50, "I_3v3": 0.12}
+      },
+      "mains_chg_peak": {
+        "title": "5 V external input, 500 mA CC 18650 charging + continuous Wi-Fi TX burst (worst case)",
+        "currents": {"I_5v": 0.95, "I_chg": 0.50, "I_3v3": 0.38}
+      },
+      "batt_wifi_tx": {
+        "title": "18650 battery backup (3.7 V), Wi-Fi TX burst + buzzer active, charger off",
+        "currents": {"I_5v": 0.0, "I_chg": 0.0, "I_3v3": 0.38}
+      },
+      "idle_monitor": {
+        "title": "Normal 5 V float, ESP32 light sleep + PT100 polling",
+        "currents": {"I_5v": 0.06, "I_chg": 0.0, "I_3v3": 0.05}
+      }
+    },
+    "sources": [
+      {"ref": "U5", "what": "TP4056 linear 500 mA Li-ion charger", "kind": "fixed", "P_W": {"mains_avg_duty": 0.68, "mains_chg_peak": 0.68, "batt_wifi_tx": 0.0, "idle_monitor": 0.01}, "basis": "TP4056.pdf p.12 PD=(VCC-VBAT)*IBAT=(4.96-3.6)*0.5A"},
+      {"ref": "U4", "what": "TLV75733PDBVR 3.3 V LDO", "kind": "fixed", "P_W": {"mains_avg_duty": 0.16, "mains_chg_peak": 0.50, "batt_wifi_tx": 0.15, "idle_monitor": 0.07}, "basis": "PD=(VSYS-3.3V)*I_3v3"},
+      {"ref": "U1", "what": "ESP32-S3-WROOM-1-N8R8 Wi-Fi module", "kind": "fixed", "P_W": {"mains_avg_duty": 0.35, "mains_chg_peak": 0.80, "batt_wifi_tx": 0.80, "idle_monitor": 0.12}, "basis": "ESP32-S3-WROOM-1 datasheet avg vs continuous TX burst"},
+      {"ref": "D1", "what": "SS34 5 V OR Schottky", "kind": "fixed", "P_W": {"mains_avg_duty": 0.05, "mains_chg_peak": 0.20, "batt_wifi_tx": 0.0, "idle_monitor": 0.02}, "basis": "SS34 Vf*I_load"},
+      {"ref": "Q3", "what": "AO3401A reverse polarity P-FET", "kind": "i2r", "R_ohm": 0.05, "I": "I_5v", "basis": "AO3401A.pdf Rds_on <= 50 mOhm @ Vgs=-4.5V"},
+      {"ref": "Q1", "what": "AO3401A battery load-share P-FET", "kind": "fixed", "P_W": {"mains_avg_duty": 0.0, "mains_chg_peak": 0.0, "batt_wifi_tx": 0.01, "idle_monitor": 0.0}, "basis": "I^2*Rds_on < 10 mW during battery backup"},
+      {"ref": "Q2", "what": "AO3400A buzzer low-side N-FET", "kind": "negligible", "why": "< 1 mW (50 mA * 48 mOhm Rds_on)"},
+      {"ref": "Q4", "what": "AO3400A relay/hooter low-side N-FET", "kind": "negligible", "why": "< 1 mW (80 mA * 48 mOhm Rds_on)"},
+      {"ref": "D2", "what": "B5819W mains-sense clamp", "kind": "negligible", "why": "Reverse-biased in normal operation (< 1 uW)"},
+      {"ref": "D3", "what": "B5819W USB VBUS OR diode", "kind": "negligible", "why": "Bench USB flashing only (0 mW in field deployment)"},
+      {"ref": "D4", "what": "SMBJ6.5CA 5V TVS", "kind": "negligible", "why": "Off-state leakage < 5 uW"},
+      {"ref": "D5", "what": "1N4148WS buzzer flyback", "kind": "negligible", "why": "Transient clamp only"},
+      {"ref": "D6", "what": "B5819W Q1 gate OR", "kind": "negligible", "why": "Microamp pull-down load (< 0.3 mW)"},
+      {"ref": "D7", "what": "B5819W Q1 gate OR", "kind": "negligible", "why": "Reverse-biased without USB"},
+      {"ref": "D8", "what": "1N4148WS relay flyback", "kind": "negligible", "why": "Transient clamp only"},
+      {"ref": "D9", "what": "SMBJ6.5CA VBUS TVS", "kind": "negligible", "why": "Off-state leakage < 5 uW"},
+      {"ref": "FB1", "what": "GZ1608D601TF AVDD ferrite bead", "kind": "negligible", "why": "2 mA * 0.3 Ohm < 2 uW"},
+      {"ref": "U2", "what": "MAX31865ATP+T RTD ADC", "kind": "negligible", "why": "< 10 mW (2 mA typ @ 3.3 V)"},
+      {"ref": "U3", "what": "DS3231SN RTC", "kind": "negligible", "why": "< 1 mW (200 uA active @ 3.3 V)"},
+      {"ref": "U6", "what": "SRV05-4 USB ESD", "kind": "negligible", "why": "Leakage < 1 uW"},
+      {"ref": "U7", "what": "SRV05-4 RTD ESD", "kind": "negligible", "why": "Leakage < 1 uW"},
+      {"ref": "U8", "what": "W25Q128JVSIQ NOR Flash", "kind": "negligible", "why": "< 5 mW avg"},
+      {"ref": "U9", "what": "SRV05-4 Ext IO ESD", "kind": "negligible", "why": "Leakage < 1 uW"},
+      {"ref": "LED1", "what": "PWR Green LED (4.7k)", "kind": "negligible", "why": "< 1 mW"},
+      {"ref": "LED2", "what": "NET White LED (1k)", "kind": "negligible", "why": "< 3 mW"},
+      {"ref": "LED3", "what": "ALARM Red LED (1k)", "kind": "negligible", "why": "< 3 mW"},
+      {"ref": "J1", "what": "5V screw terminal", "kind": "negligible", "why": "Contact R < 15 mOhm (~14 mW)"},
+      {"ref": "J2", "what": "18650 JST-XH header", "kind": "negligible", "why": "Contact R < 20 mOhm (< 6 mW)"},
+      {"ref": "J5", "what": "OLED I2C header", "kind": "negligible", "why": "< 5 mW"},
+      {"ref": "J7", "what": "Buzzer header", "kind": "negligible", "why": "< 1 mW"},
+      {"ref": "J13", "what": "Relay/Hooter header", "kind": "negligible", "why": "< 1 mW"}
+    ],
+    "parts": {
+      "U4": {"psi_jb": 63.8, "Tj_max_C": 125, "basis": "TLV75733PDBVR.pdf section 6.4 (DBV SOT-23-5 psi_jb=63.8 C/W, Tj_max=125 C)"},
+      "U5": {"theta_ja": 45.0, "Tj_max_C": 145, "basis": "TP4056.pdf p.2/12 (Tj_max=145 C; thermal regulation engages at 145 C)"},
+      "U1": {"psi_jb": 15.0, "Tj_max_C": 105, "basis": "ESP32-S3-WROOM-1 module Ta_max=85C / internal SoC Tj_max=105C"},
+      "U2": {"theta_ja": 29.0, "Tj_max_C": 150, "basis": "MAX31865ATP+T.pdf p.2 (theta_ja=29 C/W, Tj_max=150 C)"},
+      "U3": {"theta_ja": 73.0, "Tj_max_C": 125, "basis": "DS3231SN.pdf p.18 (theta_ja=73 C/W)"}
+    },
+    "pads": {
+      "U1:41": {"vias": 1, "basis": "Center 2.8 mm plated hole/via per user requirement for bottom hand-solder"},
+      "U2:21": {"vias": 1, "basis": "Center thermal via on TQFN-20 EPAD avoiding paste windows"},
+      "U5:9": {"vias": 1, "basis": "ESOP-8 EPAD plus 4x perimeter thermal vias within 0.85 mm of pad 9"}
+    }
+  }
+}
