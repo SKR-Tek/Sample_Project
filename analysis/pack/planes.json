@@ -11,7 +11,7 @@
    "zones": [
     {
      "net": "GND",
-     "area_mm2": 56.1,
+     "area_mm2": 55.9,
      "pct": 1.2,
      "pieces": 3,
      "bbox": [
@@ -22,68 +22,68 @@
      ]
     }
    ],
-   "track_mm_total": 2197.0,
+   "track_mm_total": 2086.2,
    "track_nets": 63,
    "longest_tracks": [
     [
      "+3V3",
-     195.4
+     148.7
     ],
     [
      "GND",
-     113.5
+     116.6
     ],
     [
      "/SPI_CLK",
-     106.8
+     91.4
     ],
     [
-     "/BUZZER_PWM",
-     101.8
-    ],
-    [
-     "/MUTE_BTN_EXT",
-     85.8
-    ],
-    [
-     "/I2C_SCL",
-     85.0
-    ],
-    [
-     "/HOOTER_PWM",
-     79.1
+     "Net-(D5-A)",
+     86.5
     ],
     [
      "/UART1_RX",
-     78.8
+     80.0
+    ],
+    [
+     "/RTD_DRDY",
+     76.6
     ],
     [
      "/UART1_TX",
-     76.5
-    ],
-    [
-     "/I2C_SDA",
-     64.1
-    ],
-    [
-     "/LED_NET",
-     60.4
+     75.9
     ],
     [
      "/V_5V_IN",
      59.9
     ],
     [
-     "/TAMPER_SW",
-     49.2
+     "/I2C_SDA",
+     59.9
+    ],
+    [
+     "/USB_VBUS",
+     56.9
+    ],
+    [
+     "/I2C_SCL",
+     55.4
+    ],
+    [
+     "/MUTE_BTN_EXT",
+     51.9
     ],
     [
      "/CHG_STAT",
      48.4
     ],
     [
-     "/RTC_INT",
-     44.5
+     "/TAMPER_SW",
+     47.2
+    ],
+    [
+     "Net-(D8-A)",
+     42.8
     ]
    ]
   },
@@ -91,7 +91,7 @@
    "zones": [
     {
      "net": "GND",
-     "area_mm2": 4284.4,
+     "area_mm2": 4285.5,
      "pct": 89.3,
      "pieces": 1,
      "bbox": [
@@ -110,9 +110,9 @@
    "zones": [
     {
      "net": "GND",
-     "area_mm2": 3048.9,
-     "pct": 63.6,
-     "pieces": 63,
+     "area_mm2": 2990.8,
+     "pct": 62.4,
+     "pieces": 73,
      "bbox": [
       100.3,
       100.3,
@@ -122,20 +122,20 @@
     },
     {
      "net": "+3V3",
-     "area_mm2": 681.7,
-     "pct": 14.2,
+     "area_mm2": 704.5,
+     "pct": 14.7,
      "pieces": 1,
      "bbox": [
       124.2,
       101.8,
-      149.5,
-      145.6
+      150.2,
+      146.0
      ]
     },
     {
      "net": "/VSYS",
-     "area_mm2": 332.4,
-     "pct": 6.9,
+     "area_mm2": 373.1,
+     "pct": 7.8,
      "pieces": 1,
      "bbox": [
       116.4,
@@ -146,7 +146,7 @@
     },
     {
      "net": "/V_5V_IN",
-     "area_mm2": 245.0,
+     "area_mm2": 245.2,
      "pct": 5.1,
      "pieces": 1,
      "bbox": [
@@ -165,9 +165,9 @@
    "zones": [
     {
      "net": "GND",
-     "area_mm2": 3641.1,
-     "pct": 75.9,
-     "pieces": 22,
+     "area_mm2": 3683.4,
+     "pct": 76.8,
+     "pieces": 15,
      "bbox": [
       100.3,
       100.3,
@@ -176,75 +176,75 @@
      ]
     }
    ],
-   "track_mm_total": 1060.5,
+   "track_mm_total": 1045.1,
    "track_nets": 41,
    "longest_tracks": [
     [
      "+3V3",
-     189.7
-    ],
-    [
-     "/TAMPER_SW",
-     67.6
-    ],
-    [
-     "/MUTE_BTN",
-     60.2
-    ],
-    [
-     "/SPI_MISO",
-     52.2
-    ],
-    [
-     "/SPI_MOSI",
-     46.6
+     104.4
     ],
     [
      "/I2C_SCL",
-     41.3
+     78.2
     ],
     [
-     "/DOOR_REED",
-     36.7
+     "/BUZZER_PWM",
+     55.3
+    ],
+    [
+     "/TAMPER_SW",
+     55.1
+    ],
+    [
+     "/RTD2_CS",
+     53.7
+    ],
+    [
+     "/SPI_MISO",
+     50.1
+    ],
+    [
+     "/SPI_MOSI",
+     46.0
     ],
     [
      "/DOOR_REED_EXT",
-     36.6
+     42.9
     ],
     [
-     "/VBAT_ADC",
-     34.2
+     "/DOOR_REED",
+     36.5
     ],
     [
-     "/LED_ALARM",
-     31.6
-    ],
-    [
-     "/MUTE_BTN_EXT",
-     31.0
+     "/HOOTER_PWM",
+     36.2
     ],
     [
      "/I2C_SDA",
-     30.5
+     33.5
     ],
     [
-     "/RTC_INT",
-     29.2
+     "/LED_ALARM",
+     33.0
     ],
     [
-     "/CHG_STDBY",
-     28.2
+     "/RTD_DRDY",
+     32.1
     ],
     [
-     "/USB_VBUS",
-     27.5
+     "/ONEWIRE_IO",
+     31.7
+    ],
+    [
+     "/VBAT_ADC",
+     30.0
     ]
    ]
   }
  },
  "gnd": {
   "F.Cu": {
-   "total_mm2": 56.1,
+   "total_mm2": 55.9,
    "pct": 1.2,
    "pieces": [
     {
@@ -274,7 +274,7 @@
      "holes": []
     },
     {
-     "area_mm2": 9.6,
+     "area_mm2": 9.4,
      "bbox": [
       111.5,
       131.1,
@@ -289,40 +289,42 @@
    ]
   },
   "In1.Cu": {
-   "total_mm2": 4284.4,
+   "total_mm2": 4285.5,
    "pct": 89.3,
    "pieces": [
     {
-     "area_mm2": 4284.4,
+     "area_mm2": 4285.5,
      "bbox": [
       100.3,
       100.3,
       179.7,
       159.7
      ],
-     "stitch_vias": 307,
+     "stitch_vias": 333,
      "other_net_pours": [],
-     "holes_total": 92,
+     "holes_total": 87,
      "holes": [
       {
        "shape": "slot",
-       "area_mm2": 4.9,
-       "length_mm": 4.65,
-       "width_mm": 2.05,
+       "area_mm2": 7.5,
+       "length_mm": 4.75,
+       "width_mm": 2.2,
        "bbox": [
-        145.5,
-        143.9,
-        149.5,
-        147.5
+        126.1,
+        155.1,
+        130.9,
+        157.3
        ],
        "inside": {
         "tracks": {},
         "vias": {
-         "+3V3": 2,
          "Net-(D5-A)": 1,
-         "Net-(D8-A)": 2
+         "/DOOR_REED_EXT": 1,
+         "/I2C_SCL": 1
         },
-        "th_pads": {},
+        "th_pads": {
+         "J9": 1
+        },
         "other_zones": []
        }
       },
@@ -344,6 +346,76 @@
          "/I2C_SDA": 2,
          "/LED_ALARM": 1,
          "Net-(U8-~{HOLD}{slash}~{RESET}{slash}IO_{3})": 1
+        },
+        "th_pads": {},
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 4.2,
+       "length_mm": 4.17,
+       "width_mm": 2.17,
+       "bbox": [
+        145.3,
+        106.7,
+        147.9,
+        110.9
+       ],
+       "inside": {
+        "tracks": {},
+        "vias": {
+         "/CHG_STDBY": 1,
+         "/SPI_MOSI": 1,
+         "/UART1_TX": 1,
+         "/UART1_RX": 1,
+         "/HOOTER_PWM": 1
+        },
+        "th_pads": {},
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 9.2,
+       "length_mm": 4.0,
+       "width_mm": 2.9,
+       "bbox": [
+        172.7,
+        119.0,
+        175.7,
+        123.1
+       ],
+       "inside": {
+        "tracks": {},
+        "vias": {
+         "/RTD_DRDY": 1
+        },
+        "th_pads": {
+         "J4": 1
+        },
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 5.6,
+       "length_mm": 3.93,
+       "width_mm": 2.8,
+       "bbox": [
+        139.1,
+        127.9,
+        141.9,
+        132.1
+       ],
+       "inside": {
+        "tracks": {},
+        "vias": {
+         "+3V3": 1,
+         "/I2C_SDA": 1,
+         "/LED_ALARM": 1,
+         "/I2C_SCL": 2,
+         "/RTC_INT": 1
         },
         "th_pads": {},
         "other_zones": []
@@ -396,47 +468,45 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 5.2,
-       "length_mm": 3.36,
-       "width_mm": 2.94,
+       "area_mm2": 6.2,
+       "length_mm": 3.58,
+       "width_mm": 2.3,
        "bbox": [
-        145.1,
-        111.7,
-        147.9,
-        115.5
+        149.3,
+        148.9,
+        151.7,
+        152.5
        ],
        "inside": {
         "tracks": {},
         "vias": {
-         "/TAMPER_SW": 1,
-         "/RTD2_CS": 1,
-         "/I2C_SCL": 1,
-         "/RTD_CS": 1,
-         "/RTD_DRDY": 1,
-         "/RTC_INT": 1
+         "Net-(D8-A)": 1
         },
-        "th_pads": {},
+        "th_pads": {
+         "J6": 1
+        },
         "other_zones": []
        }
       },
       {
        "shape": "slot",
-       "area_mm2": 2.9,
-       "length_mm": 3.36,
-       "width_mm": 1.24,
+       "area_mm2": 7.1,
+       "length_mm": 3.5,
+       "width_mm": 2.5,
        "bbox": [
-        127.7,
-        145.9,
-        130.5,
-        148.7
+        153.0,
+        139.9,
+        155.6,
+        143.5
        ],
        "inside": {
         "tracks": {},
         "vias": {
-         "+3V3": 2,
-         "/USB_VBUS": 1
+         "/HOOTER_PWM": 1
         },
-        "th_pads": {},
+        "th_pads": {
+         "BT1": 1
+        },
         "other_zones": []
        }
       },
@@ -465,41 +535,19 @@
       {
        "shape": "slot",
        "area_mm2": 2.8,
-       "length_mm": 3.11,
-       "width_mm": 1.23,
+       "length_mm": 3.08,
+       "width_mm": 1.41,
        "bbox": [
-        141.9,
-        112.1,
-        144.7,
-        114.5
+        129.1,
+        138.7,
+        132.1,
+        140.7
        ],
        "inside": {
         "tracks": {},
         "vias": {
-         "/TAMPER_SW": 1,
-         "/I2C_SCL": 1,
-         "/RTC_INT": 1
-        },
-        "th_pads": {},
-        "other_zones": []
-       }
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 3.8,
-       "length_mm": 3.1,
-       "width_mm": 1.96,
-       "bbox": [
-        124.9,
-        109.3,
-        127.5,
-        112.4
-       ],
-       "inside": {
-        "tracks": {},
-        "vias": {
-         "+3V3": 2,
-         "/ESP_EN": 2
+         "/I2C_SCL": 2,
+         "/DOOR_REED": 1
         },
         "th_pads": {},
         "other_zones": []
@@ -529,6 +577,28 @@
       },
       {
        "shape": "slot",
+       "area_mm2": 2.8,
+       "length_mm": 3.01,
+       "width_mm": 1.42,
+       "bbox": [
+        118.3,
+        134.9,
+        121.3,
+        136.7
+       ],
+       "inside": {
+        "tracks": {},
+        "vias": {
+         "+3V3": 1,
+         "/VBAT": 1,
+         "/LED_NET": 1
+        },
+        "th_pads": {},
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
        "area_mm2": 5.6,
        "length_mm": 2.97,
        "width_mm": 2.97,
@@ -542,27 +612,27 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 3.8,
-       "length_mm": 2.96,
-       "width_mm": 1.96,
+       "area_mm2": 2.8,
+       "length_mm": 2.95,
+       "width_mm": 1.52,
        "bbox": [
-        149.1,
-        119.3,
-        151.9,
-        121.7
+        143.3,
+        149.7,
+        146.3,
+        151.5
        ],
        "inside": null
       },
       {
        "shape": "slot",
-       "area_mm2": 2.9,
-       "length_mm": 2.95,
-       "width_mm": 1.71,
+       "area_mm2": 3.7,
+       "length_mm": 2.94,
+       "width_mm": 1.95,
        "bbox": [
-        151.7,
-        143.9,
-        153.7,
-        146.9
+        127.7,
+        145.3,
+        130.3,
+        148.3
        ],
        "inside": null
       },
@@ -607,14 +677,14 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 8.2,
+       "area_mm2": 4.4,
        "length_mm": 2.9,
-       "width_mm": 2.9,
+       "width_mm": 2.82,
        "bbox": [
-        172.7,
-        119.0,
-        175.7,
-        122.0
+        124.7,
+        131.9,
+        127.6,
+        135.0
        ],
        "inside": null
       },
@@ -624,10 +694,23 @@
        "length_mm": 2.82,
        "width_mm": 1.46,
        "bbox": [
-        129.1,
-        141.9,
-        131.9,
-        143.7
+        146.1,
+        113.7,
+        147.9,
+        116.5
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 2.7,
+       "length_mm": 2.82,
+       "width_mm": 1.46,
+       "bbox": [
+        149.7,
+        126.5,
+        152.5,
+        128.3
        ],
        "inside": null
       },
@@ -646,40 +729,14 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 2.6,
-       "length_mm": 2.8,
-       "width_mm": 1.1,
-       "bbox": [
-        151.7,
-        136.5,
-        154.1,
-        138.9
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
        "area_mm2": 3.6,
-       "length_mm": 2.72,
-       "width_mm": 2.11,
+       "length_mm": 2.7,
+       "width_mm": 2.14,
        "bbox": [
         125.3,
-        135.5,
+        135.7,
         128.2,
         137.8
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 4.4,
-       "length_mm": 2.7,
-       "width_mm": 2.5,
-       "bbox": [
-        152.3,
-        103.1,
-        154.9,
-        105.9
        ],
        "inside": null
       },
@@ -695,70 +752,44 @@
         130.7
        ],
        "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 4.4,
-       "length_mm": 2.57,
-       "width_mm": 2.57,
-       "bbox": [
-        174.7,
-        139.9,
-        177.3,
-        142.5
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 3.7,
-       "length_mm": 2.57,
-       "width_mm": 2.3,
-       "bbox": [
-        151.9,
-        148.9,
-        154.2,
-        151.5
-       ],
-       "inside": null
       }
      ]
     }
    ]
   },
   "In2.Cu": {
-   "total_mm2": 3048.9,
-   "pct": 63.6,
+   "total_mm2": 2990.8,
+   "pct": 62.4,
    "pieces": [
     {
-     "area_mm2": 2999.9,
+     "area_mm2": 2968.9,
      "bbox": [
       100.3,
       100.3,
       179.7,
       159.7
      ],
-     "stitch_vias": 239,
+     "stitch_vias": 261,
      "other_net_pours": [
       {
        "net": "+3V3",
-       "area_mm2": 681.7,
+       "area_mm2": 704.5,
        "bbox": [
         124.2,
         101.8,
-        149.5,
-        145.6
+        150.2,
+        146.0
        ],
        "hole_bbox": [
         108.2,
-        101.4,
+        101.6,
         169.7,
         157.8
        ]
       },
       {
        "net": "/VSYS",
-       "area_mm2": 332.4,
+       "area_mm2": 373.1,
        "bbox": [
         116.4,
         113.4,
@@ -767,14 +798,14 @@
        ],
        "hole_bbox": [
         108.2,
-        101.4,
+        101.6,
         169.7,
         157.8
        ]
       },
       {
        "net": "/V_5V_IN",
-       "area_mm2": 245.0,
+       "area_mm2": 245.2,
        "bbox": [
         108.4,
         108.5,
@@ -783,42 +814,38 @@
        ],
        "hole_bbox": [
         108.2,
-        101.4,
+        101.6,
         169.7,
         157.8
        ]
       }
      ],
-     "holes_total": 58,
+     "holes_total": 53,
      "holes": [
       {
        "shape": "corridor network",
-       "area_mm2": 25.3,
-       "length_mm": 25.5,
-       "width_mm": 19.08,
+       "area_mm2": 3.2,
+       "length_mm": 14.29,
+       "width_mm": 0.89,
        "bbox": [
-        123.1,
-        127.6,
-        148.6,
-        147.0
+        127.8,
+        145.8,
+        142.1,
+        146.8
        ],
        "inside": {
         "tracks": {},
         "vias": {
-         "GND": 7,
-         "+3V3": 3,
+         "+3V3": 1,
+         "/BUZZER_PWM": 1,
          "/USB_VBUS": 1,
-         "Net-(D5-A)": 1,
-         "/MUTE_BTN": 1,
-         "/RTD2_CS": 1,
-         "/LED_ALARM": 3,
-         "Net-(D8-A)": 1
+         "/RTD2_CS": 1
         },
         "th_pads": {},
         "other_zones": []
        },
-       "mean_width_mm": 0.55,
-       "corridor_mm": 46.3
+       "mean_width_mm": 0.21,
+       "corridor_mm": 15.0
       },
       {
        "shape": "slot",
@@ -844,25 +871,45 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 3.1,
-       "length_mm": 3.16,
-       "width_mm": 1.7,
+       "area_mm2": 5.1,
+       "length_mm": 3.3,
+       "width_mm": 1.9,
        "bbox": [
-        145.2,
-        112.5,
-        147.8,
-        115.4
+        153.1,
+        140.0,
+        155.1,
+        143.4
        ],
        "inside": {
         "tracks": {},
         "vias": {
-         "/RTD2_CS": 1,
-         "/I2C_SCL": 1,
-         "/RTD_CS": 1,
-         "/RTD_DRDY": 1,
-         "/RTC_INT": 1
+         "/HOOTER_PWM": 1
         },
-        "th_pads": {},
+        "th_pads": {
+         "BT1": 1
+        },
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 4.2,
+       "length_mm": 3.01,
+       "width_mm": 2.08,
+       "bbox": [
+        149.4,
+        149.4,
+        151.6,
+        152.4
+       ],
+       "inside": {
+        "tracks": {},
+        "vias": {
+         "Net-(D8-A)": 1
+        },
+        "th_pads": {
+         "J6": 1
+        },
         "other_zones": []
        }
       },
@@ -889,6 +936,19 @@
         151.1,
         116.7,
         153.8
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 7.2,
+       "length_mm": 2.7,
+       "width_mm": 2.7,
+       "bbox": [
+        104.2,
+        113.8,
+        107.0,
+        116.6
        ],
        "inside": null
       },
@@ -933,40 +993,27 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 7.2,
-       "length_mm": 2.7,
-       "width_mm": 2.7,
+       "area_mm2": 2.0,
+       "length_mm": 2.62,
+       "width_mm": 1.26,
        "bbox": [
-        104.2,
+        146.2,
         113.8,
-        107.0,
-        116.6
+        147.8,
+        116.4
        ],
        "inside": null
       },
       {
        "shape": "slot",
-       "area_mm2": 1.9,
+       "area_mm2": 2.0,
        "length_mm": 2.6,
-       "width_mm": 0.9,
+       "width_mm": 1.18,
        "bbox": [
-        151.8,
-        136.6,
-        154.0,
-        138.8
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 4.5,
-       "length_mm": 2.57,
-       "width_mm": 2.57,
-       "bbox": [
-        174.7,
-        139.9,
-        177.3,
-        142.5
+        152.4,
+        103.6,
+        154.6,
+        105.8
        ],
        "inside": null
       },
@@ -985,40 +1032,40 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 3.2,
-       "length_mm": 2.5,
-       "width_mm": 2.3,
+       "area_mm2": 4.5,
+       "length_mm": 2.57,
+       "width_mm": 2.57,
        "bbox": [
-        152.4,
-        103.2,
-        154.8,
-        105.8
+        173.8,
+        139.9,
+        176.4,
+        142.5
        ],
        "inside": null
       },
       {
        "shape": "slot",
-       "area_mm2": 4.9,
-       "length_mm": 2.3,
-       "width_mm": 2.15,
+       "area_mm2": 1.9,
+       "length_mm": 2.51,
+       "width_mm": 1.12,
        "bbox": [
-        154.0,
-        140.0,
-        156.2,
-        142.4
+        126.2,
+        155.2,
+        128.6,
+        157.0
        ],
        "inside": null
       },
       {
        "shape": "slot",
-       "area_mm2": 2.8,
-       "length_mm": 2.3,
-       "width_mm": 2.03,
+       "area_mm2": 1.4,
+       "length_mm": 2.39,
+       "width_mm": 1.15,
        "bbox": [
-        151.9,
-        149.4,
-        154.2,
-        151.5
+        118.4,
+        135.3,
+        120.8,
+        136.6
        ],
        "inside": null
       },
@@ -1044,6 +1091,32 @@
         147.4,
         155.1,
         149.8,
+        157.3
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 2.8,
+       "length_mm": 2.3,
+       "width_mm": 2.03,
+       "bbox": [
+        151.9,
+        149.4,
+        154.2,
+        151.5
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 3.1,
+       "length_mm": 2.27,
+       "width_mm": 2.27,
+       "bbox": [
+        131.2,
+        155.1,
+        133.5,
         157.3
        ],
        "inside": null
@@ -1076,19 +1149,6 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 3.1,
-       "length_mm": 2.27,
-       "width_mm": 2.27,
-       "bbox": [
-        131.2,
-        155.1,
-        133.5,
-        157.3
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
        "area_mm2": 2.3,
        "length_mm": 2.25,
        "width_mm": 1.76,
@@ -1097,6 +1157,19 @@
         155.1,
         164.5,
         157.3
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 1.5,
+       "length_mm": 2.19,
+       "width_mm": 1.13,
+       "bbox": [
+        150.2,
+        126.6,
+        152.4,
+        128.2
        ],
        "inside": null
       },
@@ -1112,57 +1185,18 @@
         157.7
        ],
        "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 2.2,
-       "length_mm": 2.15,
-       "width_mm": 1.6,
-       "bbox": [
-        122.5,
-        155.6,
-        124.1,
-        157.7
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 1.2,
-       "length_mm": 2.0,
-       "width_mm": 1.1,
-       "bbox": [
-        149.3,
-        130.4,
-        150.4,
-        132.4
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 2.6,
-       "length_mm": 2.0,
-       "width_mm": 1.6,
-       "bbox": [
-        168.1,
-        121.4,
-        169.7,
-        123.4
-       ],
-       "inside": null
       }
      ]
     },
     {
-     "area_mm2": 36.8,
+     "area_mm2": 8.0,
      "bbox": [
-      122.8,
-      127.4,
+      129.7,
+      145.8,
       141.5,
-      147.0
+      146.8
      ],
-     "stitch_vias": 7,
+     "stitch_vias": 1,
      "other_net_pours": [],
      "holes_total": 0,
      "holes": []
@@ -1170,10 +1204,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      133.9,
-      141.7,
-      134.5,
-      142.3
+      131.4,
+      140.1,
+      132.0,
+      140.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1209,10 +1243,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      141.4,
-      135.1,
-      142.0,
-      135.7
+      132.1,
+      149.1,
+      132.7,
+      149.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1222,10 +1256,23 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      127.6,
-      109.0,
-      128.2,
-      109.6
+      148.9,
+      126.2,
+      149.5,
+      126.8
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.3,
+     "bbox": [
+      141.4,
+      135.1,
+      142.0,
+      135.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1248,10 +1295,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      115.5,
-      121.0,
-      116.1,
-      121.5
+      134.0,
+      141.7,
+      134.5,
+      142.3
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1261,10 +1308,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      148.5,
-      123.5,
-      149.1,
-      124.1
+      115.5,
+      121.7,
+      116.1,
+      122.2
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1287,23 +1334,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      144.6,
-      130.9,
-      145.2,
-      131.5
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.3,
-     "bbox": [
-      135.5,
-      126.1,
-      136.1,
-      126.7
+      112.8,
+      122.3,
+      113.4,
+      122.9
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1326,10 +1360,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      131.4,
-      140.1,
-      132.0,
-      140.7
+      135.5,
+      126.1,
+      136.1,
+      126.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1339,10 +1373,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      112.8,
-      122.3,
-      113.4,
-      122.9
+      132.1,
+      136.4,
+      132.7,
+      137.0
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1356,6 +1390,19 @@
       131.6,
       126.6,
       132.1
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.3,
+     "bbox": [
+      128.3,
+      110.8,
+      128.9,
+      111.4
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1391,19 +1438,6 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      132.1,
-      136.4,
-      132.7,
-      137.0
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.3,
-     "bbox": [
       129.8,
       130.9,
       130.4,
@@ -1417,23 +1451,10 @@
     {
      "area_mm2": 0.3,
      "bbox": [
-      132.1,
-      149.1,
-      132.7,
-      149.7
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.3,
-     "bbox": [
-      123.2,
-      147.9,
-      123.8,
-      148.5
+      144.6,
+      130.9,
+      145.2,
+      131.5
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1456,10 +1477,36 @@
     {
      "area_mm2": 0.3,
      "bbox": [
+      121.0,
+      144.3,
+      121.6,
+      144.8
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.3,
+     "bbox": [
       122.0,
       124.3,
       122.6,
       124.9
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.3,
+     "bbox": [
+      123.2,
+      147.9,
+      123.8,
+      148.5
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1482,10 +1529,36 @@
     {
      "area_mm2": 0.2,
      "bbox": [
-      128.3,
-      108.2,
-      128.7,
-      108.7
+      147.9,
+      123.0,
+      148.4,
+      123.5
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      137.6,
+      126.6,
+      138.1,
+      127.0
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      133.0,
+      140.0,
+      133.4,
+      140.4
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1499,6 +1572,19 @@
       135.8,
       141.2,
       136.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      133.3,
+      140.8,
+      133.7,
+      141.2
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1534,114 +1620,10 @@
     {
      "area_mm2": 0.2,
      "bbox": [
-      128.3,
-      113.3,
-      128.7,
-      113.7
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      113.3,
-      120.8,
-      113.7,
-      121.2
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      140.8,
-      130.8,
-      141.2,
-      131.2
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      140.8,
-      143.3,
-      141.2,
-      143.7
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      145.8,
-      143.3,
-      146.2,
-      143.7
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      135.4,
-      129.1,
-      135.9,
-      129.5
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      109.8,
-      122.3,
-      110.2,
-      122.7
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      134.0,
-      143.9,
-      134.4,
-      144.3
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      143.3,
-      143.3,
-      143.7,
-      143.7
+      135.8,
+      138.3,
+      136.2,
+      138.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1655,6 +1637,45 @@
       137.3,
       136.3,
       137.8
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      136.2,
+      129.1,
+      136.7,
+      129.5
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      133.2,
+      143.1,
+      133.6,
+      143.5
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      109.8,
+      122.3,
+      110.2,
+      122.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1690,10 +1711,10 @@
     {
      "area_mm2": 0.2,
      "bbox": [
-      132.2,
-      143.0,
-      132.6,
-      143.4
+      130.8,
+      120.8,
+      131.2,
+      121.2
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1716,19 +1737,6 @@
     {
      "area_mm2": 0.2,
      "bbox": [
-      130.8,
-      120.8,
-      131.2,
-      121.2
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
       110.8,
       118.3,
       111.2,
@@ -1742,10 +1750,75 @@
     {
      "area_mm2": 0.2,
      "bbox": [
-      138.3,
+      133.3,
+      135.8,
+      133.7,
+      136.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      110.8,
+      120.8,
+      111.2,
+      121.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      113.3,
+      120.8,
+      113.7,
+      121.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
       125.8,
-      138.7,
-      126.2
+      108.3,
+      126.2,
+      108.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      110.8,
+      115.8,
+      111.2,
+      116.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      115.8,
+      118.3,
+      116.2,
+      118.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1781,49 +1854,10 @@
     {
      "area_mm2": 0.2,
      "bbox": [
-      110.8,
-      120.8,
-      111.2,
-      121.2
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      110.8,
-      115.8,
-      111.2,
-      116.2
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      115.8,
-      123.3,
-      116.2,
-      123.7
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 0.2,
-     "bbox": [
-      115.8,
-      118.3,
-      116.2,
-      118.7
+      148.3,
+      140.8,
+      148.7,
+      141.2
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1846,10 +1880,10 @@
     {
      "area_mm2": 0.2,
      "bbox": [
-      133.3,
-      135.8,
-      133.7,
-      136.2
+      115.8,
+      123.3,
+      116.2,
+      123.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1911,6 +1945,19 @@
     {
      "area_mm2": 0.2,
      "bbox": [
+      158.3,
+      148.3,
+      158.7,
+      148.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
       160.8,
       148.3,
       161.2,
@@ -1937,10 +1984,49 @@
     {
      "area_mm2": 0.2,
      "bbox": [
+      155.8,
+      128.3,
+      156.2,
+      128.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      158.3,
+      143.3,
+      158.7,
+      143.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
       160.8,
       150.8,
       161.2,
       151.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      155.8,
+      130.8,
+      156.2,
+      131.2
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -1959,273 +2045,205 @@
      "other_net_pours": [],
      "holes_total": 0,
      "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      158.3,
+      145.8,
+      158.7,
+      146.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      155.8,
+      133.3,
+      156.2,
+      133.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      155.8,
+      123.3,
+      156.2,
+      123.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      158.3,
+      140.8,
+      158.7,
+      141.2
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      155.8,
+      138.3,
+      156.2,
+      138.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 0.2,
+     "bbox": [
+      135.8,
+      148.3,
+      136.2,
+      148.7
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
     }
    ]
   },
   "B.Cu": {
-   "total_mm2": 3641.1,
-   "pct": 75.9,
+   "total_mm2": 3683.4,
+   "pct": 76.8,
    "pieces": [
     {
-     "area_mm2": 3249.3,
+     "area_mm2": 3484.9,
      "bbox": [
       100.3,
       100.3,
       179.7,
       159.7
      ],
-     "stitch_vias": 260,
+     "stitch_vias": 304,
      "other_net_pours": [],
      "holes_total": 38,
      "holes": [
       {
-       "shape": "slot",
-       "area_mm2": 1226.1,
-       "length_mm": 55.39,
-       "width_mm": 54.25,
+       "shape": "corridor network",
+       "area_mm2": 39.8,
+       "length_mm": 26.8,
+       "width_mm": 8.4,
        "bbox": [
         113.8,
-        101.4,
-        167.7,
-        157.3
+        107.6,
+        122.2,
+        134.4
        ],
        "inside": {
         "tracks": {
-         "/MAINS_SENSE": 6,
-         "+3V3": 71,
-         "/BUZZER_PWM": 4,
-         "/USB_VBUS": 4,
          "/V_5V_IN": 1,
-         "/VSYS": 1,
-         "Net-(D5-A)": 7,
-         "/ESP_BOOT": 7,
-         "/UART0_RX": 4,
-         "/CHG_STDBY": 21,
-         "/MUTE_BTN_EXT": 12,
-         "/VBAT": 11,
-         "/TAMPER_SW": 58,
-         "/MUTE_BTN": 30,
-         "/I2C_SDA": 11,
-         "/DOOR_REED_EXT": 32,
-         "/VBAT_ADC": 7,
-         "/RTD2_CS": 19,
-         "/ESP_EN": 9,
-         "/LED_ALARM": 17,
-         "/I2C_SCL": 19,
-         "/ONEWIRE_IO": 16,
-         "/SPI_MOSI": 7,
-         "/SPI_CLK": 2,
-         "/RTD_CS": 10,
-         "/SPI_MISO": 14,
-         "/RTD_DRDY": 6,
-         "/UART1_TX": 8,
-         "/UART1_RX": 15,
-         "/RTC_INT": 8,
-         "/CR2032_VBAT": 4,
-         "/DOOR_REED": 11,
-         "/LED_NET": 4,
-         "/FLASH_CS": 2,
-         "/RTD2_DRDY": 5,
-         "/HOOTER_PWM": 9,
-         "/CHG_STAT": 2,
-         "Net-(D8-A)": 8,
-         "Net-(U8-~{HOLD}{slash}~{RESET}{slash}IO_{3})": 6
+         "/VBAT": 5,
+         "/VBAT_ADC": 1
         },
         "vias": {
-         "/MAINS_SENSE": 3,
-         "GND": 47,
-         "+3V3": 38,
-         "/BUZZER_PWM": 3,
-         "/USB_VBUS": 4,
-         "/V_5V_IN": 4,
-         "/VSYS": 6,
-         "Net-(D5-A)": 4,
-         "/ESP_BOOT": 2,
-         "/UART0_RX": 3,
-         "/CHG_STDBY": 5,
-         "/MUTE_BTN_EXT": 4,
-         "/VBAT": 4,
-         "/TAMPER_SW": 7,
-         "/MUTE_BTN": 2,
-         "/I2C_SDA": 12,
-         "/DOOR_REED_EXT": 4,
-         "/VBAT_ADC": 4,
-         "/RTD2_CS": 6,
-         "/ESP_EN": 4,
-         "/LED_ALARM": 8,
-         "/I2C_SCL": 16,
-         "/ONEWIRE_IO": 7,
-         "/SPI_MOSI": 6,
-         "/SPI_CLK": 3,
-         "/RTD_CS": 4,
-         "/SPI_MISO": 8,
-         "/RTD_DRDY": 3,
-         "/UART1_TX": 2,
-         "/UART1_RX": 2,
-         "/UART0_TX": 1,
-         "/RTC_INT": 9,
-         "/CR2032_VBAT": 2,
-         "/DOOR_REED": 6,
-         "/LED_NET": 2,
-         "/FLASH_CS": 4,
-         "/RTD2_DRDY": 2,
-         "/HOOTER_PWM": 4,
-         "/CHG_STAT": 2,
-         "Net-(D8-A)": 4,
-         "Net-(U8-~{HOLD}{slash}~{RESET}{slash}IO_{3})": 6
-        },
-        "th_pads": {
-         "J6": 1,
-         "BT1": 1,
-         "J9": 3,
-         "J11": 3
-        },
-        "other_zones": []
-       }
-      },
-      {
-       "shape": "corridor network",
-       "area_mm2": 14.4,
-       "length_mm": 17.25,
-       "width_mm": 2.1,
-       "bbox": [
-        158.7,
-        125.7,
-        160.9,
-        143.0
-       ],
-       "inside": {
-        "tracks": {
-         "/MUTE_BTN_EXT": 3
-        },
-        "vias": {
-         "/MUTE_BTN_EXT": 1
-        },
-        "th_pads": {
-         "J8": 1
-        },
-        "other_zones": []
-       },
-       "mean_width_mm": 0.75,
-       "corridor_mm": 19.2
-      },
-      {
-       "shape": "corridor network",
-       "area_mm2": 18.4,
-       "length_mm": 16.39,
-       "width_mm": 3.35,
-       "bbox": [
-        160.8,
-        121.3,
-        164.4,
-        137.6
-       ],
-       "inside": {
-        "tracks": {
-         "Net-(D8-A)": 4
-        },
-        "vias": {
-         "Net-(D8-A)": 1
-        },
-        "th_pads": {
-         "J8": 1,
-         "J13": 1
-        },
-        "other_zones": []
-       },
-       "mean_width_mm": 0.77,
-       "corridor_mm": 23.8
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 7.6,
-       "length_mm": 11.6,
-       "width_mm": 1.0,
-       "bbox": [
-        157.8,
-        134.0,
-        158.8,
-        145.6
-       ],
-       "inside": {
-        "tracks": {
-         "/SPI_CLK": 1
-        },
-        "vias": {
-         "/SPI_CLK": 2
+         "/V_5V_IN": 3,
+         "/VBAT": 2,
+         "/VBAT_ADC": 2
         },
         "th_pads": {},
         "other_zones": []
-       }
+       },
+       "mean_width_mm": 1.05,
+       "corridor_mm": 38.0
       },
       {
-       "shape": "slot",
-       "area_mm2": 16.9,
-       "length_mm": 10.25,
-       "width_mm": 3.65,
+       "shape": "corridor network",
+       "area_mm2": 35.6,
+       "length_mm": 23.4,
+       "width_mm": 8.91,
        "bbox": [
-        127.2,
-        147.0,
-        130.9,
-        157.3
+        110.0,
+        120.0,
+        121.2,
+        142.2
        ],
        "inside": {
         "tracks": {
-         "+3V3": 7
-        },
-        "vias": {
-         "+3V3": 3
-        },
-        "th_pads": {
-         "J9": 1
-        },
-        "other_zones": []
-       }
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 7.5,
-       "length_mm": 9.2,
-       "width_mm": 1.83,
-       "bbox": [
-        108.0,
-        142.0,
-        109.8,
-        151.2
-       ],
-       "inside": {
-        "tracks": {
-         "+3V3": 1
+         "+3V3": 11,
+         "/USB_VBUS": 1,
+         "/VBAT": 4,
+         "/LED_NET": 1
         },
         "vias": {
          "+3V3": 2,
-         "/LED_ALARM": 1
+         "/USB_VBUS": 2,
+         "/V_5V_IN": 1,
+         "/VBAT": 2,
+         "/LED_NET": 2
         },
         "th_pads": {},
+        "other_zones": []
+       },
+       "mean_width_mm": 1.02,
+       "corridor_mm": 34.9
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 29.1,
+       "length_mm": 12.82,
+       "width_mm": 3.56,
+       "bbox": [
+        172.8,
+        110.2,
+        176.4,
+        123.0
+       ],
+       "inside": {
+        "tracks": {
+         "/RTD_DRDY": 3
+        },
+        "vias": {
+         "/RTD_DRDY": 2
+        },
+        "th_pads": {
+         "J4": 3
+        },
         "other_zones": []
        }
       },
       {
        "shape": "slot",
-       "area_mm2": 7.1,
-       "length_mm": 6.85,
-       "width_mm": 2.1,
+       "area_mm2": 6.8,
+       "length_mm": 9.91,
+       "width_mm": 1.0,
        "bbox": [
-        167.7,
-        121.3,
-        169.8,
-        128.2
+        156.8,
+        129.6,
+        164.2,
+        136.8
        ],
        "inside": {
         "tracks": {
-         "Net-(D5-A)": 3
+         "/TAMPER_SW": 2
         },
         "vias": {
-         "Net-(D5-A)": 1
+         "/TAMPER_SW": 2
         },
-        "th_pads": {
-         "J7": 1
-        },
+        "th_pads": {},
         "other_zones": []
        }
       },
@@ -2253,9 +2271,9 @@
       },
       {
        "shape": "corridor network",
-       "area_mm2": 10.9,
-       "length_mm": 6.34,
-       "width_mm": 5.2,
+       "area_mm2": 10.8,
+       "length_mm": 6.29,
+       "width_mm": 5.15,
        "bbox": [
         113.9,
         149.4,
@@ -2276,8 +2294,8 @@
         },
         "other_zones": []
        },
-       "mean_width_mm": 0.71,
-       "corridor_mm": 15.5
+       "mean_width_mm": 0.7,
+       "corridor_mm": 15.3
       },
       {
        "shape": "slot",
@@ -2303,12 +2321,106 @@
       },
       {
        "shape": "slot",
+       "area_mm2": 8.4,
+       "length_mm": 5.61,
+       "width_mm": 3.13,
+       "bbox": [
+        152.0,
+        146.8,
+        155.2,
+        152.4
+       ],
+       "inside": {
+        "tracks": {
+         "Net-(D8-A)": 2
+        },
+        "vias": {
+         "Net-(D8-A)": 2
+        },
+        "th_pads": {
+         "J6": 1
+        },
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 3.2,
+       "length_mm": 4.4,
+       "width_mm": 1.0,
+       "bbox": [
+        139.2,
+        111.4,
+        142.6,
+        114.8
+       ],
+       "inside": {
+        "tracks": {
+         "/MUTE_BTN": 1
+        },
+        "vias": {
+         "/MUTE_BTN": 2
+        },
+        "th_pads": {},
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 5.0,
+       "length_mm": 3.99,
+       "width_mm": 2.1,
+       "bbox": [
+        160.8,
+        121.3,
+        162.9,
+        125.4
+       ],
+       "inside": {
+        "tracks": {
+         "Net-(D8-A)": 3
+        },
+        "vias": {
+         "Net-(D8-A)": 1
+        },
+        "th_pads": {
+         "J13": 1
+        },
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
        "area_mm2": 4.9,
-       "length_mm": 3.8,
-       "width_mm": 2.39,
+       "length_mm": 3.99,
+       "width_mm": 2.1,
+       "bbox": [
+        152.6,
+        155.1,
+        154.7,
+        159.2
+       ],
+       "inside": {
+        "tracks": {
+         "/I2C_SCL": 3
+        },
+        "vias": {
+         "/I2C_SCL": 1
+        },
+        "th_pads": {
+         "J5": 1
+        },
+        "other_zones": []
+       }
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 4.8,
+       "length_mm": 3.83,
+       "width_mm": 2.31,
        "bbox": [
         121.3,
-        151.1,
+        151.2,
         125.0,
         153.8
        ],
@@ -2326,60 +2438,12 @@
       {
        "shape": "slot",
        "area_mm2": 5.6,
-       "length_mm": 3.65,
-       "width_mm": 2.1,
+       "length_mm": 2.89,
+       "width_mm": 2.89,
        "bbox": [
-        170.4,
-        124.2,
-        172.6,
-        127.9
-       ],
-       "inside": {
-        "tracks": {
-         "/TAMPER_SW": 2
-        },
-        "vias": {
-         "/TAMPER_SW": 1
-        },
-        "th_pads": {
-         "J12": 1
-        },
-        "other_zones": []
-       }
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 4.6,
-       "length_mm": 3.58,
-       "width_mm": 2.11,
-       "bbox": [
-        138.9,
-        155.1,
-        141.0,
-        158.8
-       ],
-       "inside": {
-        "tracks": {
-         "/SPI_CLK": 3
-        },
-        "vias": {
-         "/SPI_CLK": 1
-        },
-        "th_pads": {
-         "J9": 1
-        },
-        "other_zones": []
-       }
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 5.8,
-       "length_mm": 2.98,
-       "width_mm": 2.98,
-       "bbox": [
-        104.1,
+        104.2,
         117.2,
-        107.1,
+        107.0,
         120.2
        ],
        "inside": null
@@ -2399,79 +2463,27 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 7.7,
-       "length_mm": 2.8,
-       "width_mm": 2.8,
+       "area_mm2": 3.7,
+       "length_mm": 2.48,
+       "width_mm": 2.2,
        "bbox": [
-        172.8,
-        119.1,
-        175.6,
-        121.9
+        103.3,
+        128.4,
+        105.7,
+        130.6
        ],
        "inside": null
       },
       {
        "shape": "slot",
-       "area_mm2": 6.2,
-       "length_mm": 2.8,
-       "width_mm": 2.8,
+       "area_mm2": 4.3,
+       "length_mm": 2.48,
+       "width_mm": 2.48,
        "bbox": [
-        172.8,
-        115.6,
-        175.6,
-        118.4
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 6.2,
-       "length_mm": 2.8,
-       "width_mm": 2.8,
-       "bbox": [
-        172.8,
-        112.1,
-        175.6,
-        114.9
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 4.5,
-       "length_mm": 2.58,
-       "width_mm": 2.58,
-       "bbox": [
-        174.7,
+        173.8,
         139.9,
-        177.3,
-        142.5
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 3.8,
-       "length_mm": 2.57,
-       "width_mm": 2.3,
-       "bbox": [
-        103.2,
-        128.3,
-        105.8,
-        130.7
-       ],
-       "inside": null
-      },
-      {
-       "shape": "slot",
-       "area_mm2": 3.8,
-       "length_mm": 2.57,
-       "width_mm": 2.3,
-       "bbox": [
-        151.9,
-        148.9,
-        154.2,
-        151.5
+        176.3,
+        142.4
        ],
        "inside": null
       },
@@ -2503,26 +2515,91 @@
       },
       {
        "shape": "slot",
-       "area_mm2": 4.3,
-       "length_mm": 2.3,
-       "width_mm": 2.3,
+       "area_mm2": 3.1,
+       "length_mm": 2.18,
+       "width_mm": 2.18,
        "bbox": [
-        147.4,
+        131.2,
         155.1,
-        149.8,
+        133.4,
         157.3
        ],
        "inside": null
       },
       {
        "shape": "slot",
-       "area_mm2": 3.2,
-       "length_mm": 2.27,
-       "width_mm": 2.27,
+       "area_mm2": 3.1,
+       "length_mm": 2.18,
+       "width_mm": 2.18,
        "bbox": [
-        131.2,
+        161.2,
+        125.7,
+        163.4,
+        127.9
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 3.1,
+       "length_mm": 2.18,
+       "width_mm": 2.18,
+       "bbox": [
+        172.9,
+        125.7,
+        175.1,
+        127.9
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 3.1,
+       "length_mm": 2.18,
+       "width_mm": 2.18,
+       "bbox": [
+        162.2,
         155.1,
-        133.5,
+        164.4,
+        157.3
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 3.5,
+       "length_mm": 2.1,
+       "width_mm": 2.1,
+       "bbox": [
+        136.4,
+        155.1,
+        138.5,
+        157.3
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 3.5,
+       "length_mm": 2.1,
+       "width_mm": 2.1,
+       "bbox": [
+        138.9,
+        155.1,
+        141.0,
+        157.3
+       ],
+       "inside": null
+      },
+      {
+       "shape": "slot",
+       "area_mm2": 3.5,
+       "length_mm": 2.1,
+       "width_mm": 2.1,
+       "bbox": [
+        141.4,
+        155.1,
+        143.6,
         157.3
        ],
        "inside": null
@@ -2530,113 +2607,78 @@
      ]
     },
     {
-     "area_mm2": 81.8,
+     "area_mm2": 72.2,
      "bbox": [
-      118.6,
-      121.3,
-      134.6,
-      139.8
+      125.8,
+      121.2,
+      135.4,
+      138.0
      ],
-     "stitch_vias": 8,
+     "stitch_vias": 5,
      "other_net_pours": [],
      "holes_total": 2,
      "holes": [
       {
        "shape": "slot",
-       "area_mm2": 3.2,
-       "length_mm": 3.48,
-       "width_mm": 1.34,
+       "area_mm2": 1.6,
+       "length_mm": 2.04,
+       "width_mm": 1.01,
        "bbox": [
-        124.8,
-        129.6,
-        126.4,
-        133.0
+        129.3,
+        126.6,
+        131.1,
+        128.1
        ],
-       "inside": {
-        "tracks": {
-         "+3V3": 3
-        },
-        "vias": {
-         "+3V3": 2
-        },
-        "th_pads": {},
-        "other_zones": []
-       }
+       "inside": null
       },
       {
        "shape": "slot",
-       "area_mm2": 1.5,
-       "length_mm": 1.73,
-       "width_mm": 1.01,
+       "area_mm2": 1.6,
+       "length_mm": 1.9,
+       "width_mm": 1.0,
        "bbox": [
-        125.5,
-        133.2,
-        126.8,
-        134.9
+        126.5,
+        128.8,
+        128.5,
+        129.8
        ],
        "inside": null
       }
      ]
     },
     {
-     "area_mm2": 40.7,
+     "area_mm2": 28.7,
      "bbox": [
-      139.3,
-      139.2,
-      153.0,
-      150.0
+      123.0,
+      111.4,
+      127.2,
+      140.2
      ],
-     "stitch_vias": 6,
+     "stitch_vias": 7,
      "other_net_pours": [],
      "holes_total": 0,
      "holes": []
     },
     {
-     "area_mm2": 40.0,
+     "area_mm2": 20.2,
      "bbox": [
-      145.7,
-      118.3,
-      152.6,
-      131.8
-     ],
-     "stitch_vias": 5,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 39.5,
-     "bbox": [
-      137.7,
-      130.9,
-      145.6,
-      142.0
-     ],
-     "stitch_vias": 2,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 31.7,
-     "bbox": [
-      130.7,
-      131.2,
-      137.1,
-      144.0
-     ],
-     "stitch_vias": 2,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 26.7,
-     "bbox": [
-      137.7,
-      124.4,
+      139.9,
+      126.8,
       144.8,
-      132.8
+      136.6
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 17.3,
+     "bbox": [
+      128.2,
+      109.4,
+      130.7,
+      122.2
      ],
      "stitch_vias": 2,
      "other_net_pours": [],
@@ -2644,12 +2686,12 @@
      "holes": []
     },
     {
-     "area_mm2": 20.5,
+     "area_mm2": 13.7,
      "bbox": [
-      141.4,
-      130.0,
-      147.4,
-      137.8
+      127.6,
+      118.3,
+      133.2,
+      126.2
      ],
      "stitch_vias": 2,
      "other_net_pours": [],
@@ -2657,9 +2699,9 @@
      "holes": []
     },
     {
-     "area_mm2": 17.7,
+     "area_mm2": 10.6,
      "bbox": [
-      132.0,
+      131.9,
       124.7,
       137.1,
       133.6
@@ -2670,12 +2712,12 @@
      "holes": []
     },
     {
-     "area_mm2": 15.6,
+     "area_mm2": 7.1,
      "bbox": [
-      146.6,
-      114.8,
-      152.4,
-      119.8
+      138.3,
+      119.3,
+      142.2,
+      123.4
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -2683,90 +2725,12 @@
      "holes": []
     },
     {
-     "area_mm2": 15.0,
+     "area_mm2": 6.8,
      "bbox": [
-      146.8,
-      131.9,
-      153.4,
-      138.0
-     ],
-     "stitch_vias": 0,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 14.6,
-     "bbox": [
-      152.6,
-      137.2,
-      156.5,
-      145.9
-     ],
-     "stitch_vias": 2,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 12.5,
-     "bbox": [
-      127.0,
-      130.0,
-      134.1,
-      139.3
-     ],
-     "stitch_vias": 1,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 6.6,
-     "bbox": [
-      152.6,
-      117.0,
-      153.8,
-      127.4
-     ],
-     "stitch_vias": 2,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 5.8,
-     "bbox": [
-      131.2,
-      140.0,
-      133.2,
-      144.8
-     ],
-     "stitch_vias": 2,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 5.5,
-     "bbox": [
-      129.8,
-      128.2,
-      132.8,
-      132.6
-     ],
-     "stitch_vias": 2,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 4.6,
-     "bbox": [
-      119.1,
-      123.6,
-      121.4,
-      129.6
+      137.9,
+      116.6,
+      140.3,
+      120.7
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -2787,12 +2751,12 @@
      "holes": []
     },
     {
-     "area_mm2": 4.5,
+     "area_mm2": 4.3,
      "bbox": [
-      126.4,
-      108.0,
-      130.0,
-      110.1
+      136.0,
+      116.2,
+      137.9,
+      122.5
      ],
      "stitch_vias": 2,
      "other_net_pours": [],
@@ -2800,25 +2764,12 @@
      "holes": []
     },
     {
-     "area_mm2": 2.4,
+     "area_mm2": 4.2,
      "bbox": [
-      133.8,
-      141.6,
-      134.6,
-      145.2
-     ],
-     "stitch_vias": 2,
-     "other_net_pours": [],
-     "holes_total": 0,
-     "holes": []
-    },
-    {
-     "area_mm2": 1.0,
-     "bbox": [
-      152.2,
-      115.6,
-      152.8,
-      117.8
+      137.7,
+      126.5,
+      140.0,
+      131.3
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -2826,12 +2777,38 @@
      "holes": []
     },
     {
-     "area_mm2": 0.9,
+     "area_mm2": 3.7,
      "bbox": [
-      152.2,
-      111.6,
-      152.8,
-      113.4
+      140.8,
+      143.0,
+      144.2,
+      144.6
+     ],
+     "stitch_vias": 2,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 2.8,
+     "bbox": [
+      131.4,
+      139.8,
+      132.0,
+      145.3
+     ],
+     "stitch_vias": 1,
+     "other_net_pours": [],
+     "holes_total": 0,
+     "holes": []
+    },
+    {
+     "area_mm2": 2.5,
+     "bbox": [
+      149.0,
+      140.6,
+      151.2,
+      142.8
      ],
      "stitch_vias": 1,
      "other_net_pours": [],
@@ -2846,68 +2823,68 @@
   "y0": 99.95,
   "rows": [
    [
-    3,
-    8,
-    6,
-    5,
-    6,
-    3,
-    12,
-    8,
-    0
-   ],
-   [
-    6,
-    5,
     4,
+    10,
+    7,
+    4,
+    6,
     2,
-    3,
-    6,
-    3,
+    12,
     6,
     0
    ],
    [
-    11,
+    7,
+    5,
+    6,
+    3,
+    4,
+    8,
+    4,
+    6,
+    0
+   ],
+   [
+    12,
     9,
     4,
-    5,
-    3,
-    9,
     7,
-    10,
-    0
-   ],
-   [
-    7,
-    11,
-    9,
-    5,
-    5,
-    5,
-    10,
-    10,
-    0
-   ],
-   [
-    5,
-    8,
+    4,
+    12,
     6,
-    5,
+    10,
+    0
+   ],
+   [
+    8,
+    10,
     7,
+    6,
+    4,
     6,
     16,
+    7,
+    0
+   ],
+   [
     9,
+    6,
+    5,
+    8,
+    6,
+    8,
+    16,
+    7,
     0
    ],
    [
     5,
     5,
+    6,
     4,
-    2,
-    2,
-    1,
-    10,
+    3,
+    4,
+    9,
     5,
     0
    ],
@@ -2925,7 +2902,7 @@
   ]
  },
  "edge_stitch": {
-  "vias_within_3mm": 41,
+  "vias_within_3mm": 46,
   "perimeter_mm": 276.6,
   "gaps_over_10mm": [
    {
@@ -2940,20 +2917,9 @@
     ]
    },
    {
-    "gap_mm": 20.0,
+    "gap_mm": 21.4,
     "from_xy": [
-     100.0,
-     144.0
-    ],
-    "to_xy": [
-     100.0,
-     124.0
-    ]
-   },
-   {
-    "gap_mm": 19.6,
-    "from_xy": [
-     128.0,
+     126.2,
      100.0
     ],
     "to_xy": [
@@ -3004,13 +2970,24 @@
      180.0,
      108.0
     ]
+   },
+   {
+    "gap_mm": 13.4,
+    "from_xy": [
+     147.6,
+     100.0
+    ],
+    "to_xy": [
+     161.0,
+     100.0
+    ]
    }
   ]
  },
  "weakly_stitched_gnd_pieces": [
   {
    "layer": "F.Cu",
-   "area_mm2": 9.6,
+   "area_mm2": 9.4,
    "bbox": [
     111.5,
     131.1,
@@ -3020,46 +2997,46 @@
    "stitch_vias": 1
   },
   {
-   "layer": "B.Cu",
-   "area_mm2": 15.6,
+   "layer": "In2.Cu",
+   "area_mm2": 8.0,
    "bbox": [
-    146.6,
-    114.8,
-    152.4,
-    119.8
+    129.7,
+    145.8,
+    141.5,
+    146.8
    ],
    "stitch_vias": 1
   },
   {
    "layer": "B.Cu",
-   "area_mm2": 15.0,
+   "area_mm2": 20.2,
    "bbox": [
-    146.8,
-    131.9,
-    153.4,
-    138.0
-   ],
-   "stitch_vias": 0
-  },
-  {
-   "layer": "B.Cu",
-   "area_mm2": 12.5,
-   "bbox": [
-    127.0,
-    130.0,
-    134.1,
-    139.3
+    139.9,
+    126.8,
+    144.8,
+    136.6
    ],
    "stitch_vias": 1
   },
   {
    "layer": "B.Cu",
-   "area_mm2": 4.6,
+   "area_mm2": 7.1,
    "bbox": [
-    119.1,
-    123.6,
-    121.4,
-    129.6
+    138.3,
+    119.3,
+    142.2,
+    123.4
+   ],
+   "stitch_vias": 1
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 6.8,
+   "bbox": [
+    137.9,
+    116.6,
+    140.3,
+    120.7
    ],
    "stitch_vias": 1
   },
@@ -3073,6 +3050,39 @@
     110.0
    ],
    "stitch_vias": 1
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 4.2,
+   "bbox": [
+    137.7,
+    126.5,
+    140.0,
+    131.3
+   ],
+   "stitch_vias": 1
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 2.8,
+   "bbox": [
+    131.4,
+    139.8,
+    132.0,
+    145.3
+   ],
+   "stitch_vias": 1
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 2.5,
+   "bbox": [
+    149.0,
+    140.6,
+    151.2,
+    142.8
+   ],
+   "stitch_vias": 1
   }
  ],
  "inner_layer_tracks": {
@@ -3081,11 +3091,8 @@
  },
  "coverage": {
   "warnings": [
-   "no review_config.json in the pack: built-in defaults used (ground from the netlist, name-pattern classes, no hot loops configured, no power runs)",
-   "no netlist.json: nothing derived from topology (switch nodes, hot loops, ground)",
-   "ground_nets not configured: using ['GND'] (built-in default)",
-   "In1.Cu ground piece at [100.3, 100.3, 179.7, 159.7]: 92 slots, only the 25 longest are listed",
-   "In2.Cu ground piece at [100.3, 100.3, 179.7, 159.7]: 58 slots, only the 25 longest are listed",
+   "In1.Cu ground piece at [100.3, 100.3, 179.7, 159.7]: 87 slots, only the 25 longest are listed",
+   "In2.Cu ground piece at [100.3, 100.3, 179.7, 159.7]: 53 slots, only the 25 longest are listed",
    "B.Cu ground piece at [100.3, 100.3, 179.7, 159.7]: 38 slots, only the 25 longest are listed"
   ],
   "ground_nets": [
