@@ -584,13 +584,15 @@ def build(r):
     safe_track(r, "F.Cu", 0.22, pt(69.5, 13.5), pt(69.5, 10.6), pt(63.03, 10.6), ("R35", "2"))
 
     # AVDD filter & U2.21 thermal/GND tie + clean escapes for U2.18 (RTD_DRDY), U2.19 (+3V3), U2.13 (RTD_CS)
-    safe_track(r, "F.Cu", 0.30, ("FB1", "1"), ("C16", "1"), ("C10", "1"))
-    safe_track(r, "F.Cu", 0.25, ("C10", "1"), pt(51.4, 17.5), pt(54.3, 17.5), pt(54.3, 15.8), ("U2", "20"))
+    safe_track(r, "F.Cu", 0.30, ("FB1", "1"), ("C16", "1"), pt(51.2, 13.8), pt(51.2, 15.225), ("C10", "1"))
+    safe_track(r, "F.Cu", 0.25, ("C10", "1"), pt(53.4, 15.80), ("U2", "20"))
     safe_track(r, "F.Cu", 0.25, ("U2", "21", 0), pt(55.6, 13.85), pt(55.6, 13.2), ("U2", "16"))
-    safe_track(r, "F.Cu", 0.20, ("U2", "18"), pt(53.6, 14.50), pt(52.0, 14.30))
-    safe_track(r, "F.Cu", 0.20, ("U2", "19"), pt(53.70, 15.15), pt(53.70, 16.5))
-    if r.via_problem(pt(53.70, 16.5), "+3V3", 0.6, 0.3) is None:
-        r.via(pt(53.70, 16.5), "+3V3", 0.6, 0.3)
+    safe_track(r, "F.Cu", 0.20, ("U2", "18"), pt(53.4, 14.30))
+    if r.via_problem(pt(53.4, 14.30), "/RTD_DRDY", 0.45, 0.2) is None:
+        r.via(pt(53.4, 14.30), "/RTD_DRDY", 0.45, 0.2)
+    safe_track(r, "F.Cu", 0.20, ("U2", "19"), pt(53.70, 15.15))
+    if r.via_problem(pt(53.70, 15.15), "+3V3", 0.45, 0.2) is None:
+        r.via(pt(53.70, 15.15), "+3V3", 0.45, 0.2)
     safe_track(r, "F.Cu", 0.20, ("U2", "13"), pt(57.0, 10.6), pt(57.825, 10.6), ("R13", "2"))
     safe_track(r, "F.Cu", 0.20, ("U2", "14"), pt(56.35, 10.5), pt(55.2, 10.5))
     if r.via_problem(pt(55.2, 10.5), "/SPI_MISO", 0.6, 0.3) is None:
@@ -608,7 +610,7 @@ def build(r):
     if r.via_problem(pt(67.20, 13.2), "+3V3", 0.6, 0.3) is None:
         r.via(pt(67.20, 13.2), "+3V3", 0.6, 0.3)
     route_seg(r, gr, 0.25, pt(67.20, 13.2), pt(54.2, 10.2), net="+3V3", prefer_layer="B.Cu")
-    route_seg(r, gr, 0.25, pt(53.70, 16.5), pt(54.2, 10.2), net="+3V3", prefer_layer="B.Cu")
+    route_seg(r, gr, 0.25, pt(53.70, 15.15), pt(54.2, 10.2), net="+3V3", prefer_layer="B.Cu")
     safe_track(r, "F.Cu", 0.25, ("C9", "1"), pt(51.43, 8.9), pt(52.99, 8.9), ("FB1", "2"))
     route_seg(r, gr, 0.25, ("FB1", "2"), ("R13", "1"), net="+3V3")
     print("Block 0/1 Analog done", flush=True)
@@ -664,8 +666,8 @@ def build(r):
         r.via(pt(19.025, 29.95), "/CHG_STDBY", 0.6, 0.3)
     safe_track(r, "F.Cu", 0.25, ("R16", "1"), ("R17", "1"))
 
-    connect_chain(r, gr, 0.40, [("D9", "1"), ("C23", "1"), ("C24", "1"), ("D3", "2"), ("U6", "5")], net="/USB_VBUS")
-    route_seg(r, gr, 0.40, ("C24", "1"), ("D7", "2"), net="/USB_VBUS", prefer_layer="B.Cu")
+    connect_chain(r, gr, 0.40, [("D9", "1"), ("C23", "1"), ("D3", "2"), ("U6", "5"), ("C24", "1")], net="/USB_VBUS")
+    route_seg(r, gr, 0.40, ("D3", "2"), ("D7", "2"), net="/USB_VBUS", prefer_layer="B.Cu")
     print("Block 2 USB done", flush=True)
 
     # =========================================================================
@@ -695,6 +697,9 @@ def build(r):
     # Place clean vias for /VSYS on D5.1 (north) & D8.1 (north), keeping Q4.1 trace at x=39.25 strictly clear of D5.2 & Q4.2!
     safe_track(r, "F.Cu", 0.25, ("R31", "2"), ("R21", "1"), pt(39.25, 51.5), pt(39.25, 47.25), ("Q4", "1"))
     safe_track(r, "F.Cu", 0.40, ("Q4", "3"), pt(42.14, 49.7), pt(46.05, 49.7), ("D8", "2"))
+    safe_track(r, "F.Cu", 0.40, pt(43.9, 49.7), pt(43.9, 50.5), net="Net-(D8-A)")
+    if r.via_problem(pt(43.9, 50.5), "Net-(D8-A)", 0.6, 0.3) is None:
+        r.via(pt(43.9, 50.5), "Net-(D8-A)", 0.6, 0.3)
     connect_chain(r, gr, 0.25, [("R30", "2"), ("R20", "1"), ("Q2", "1")], net="Net-(Q2-G)")
     safe_track(r, "F.Cu", 0.40, ("Q2", "3"), pt(34.74, 49.4), pt(38.45, 49.4), ("D5", "2"))
     r.via_near("Q4", "2", max_r=2.5)
@@ -716,16 +721,24 @@ def build(r):
     if r.via_problem(pt(39.60, 42.80), "/TAMPER_SW", 0.6, 0.3) is None:
         r.via(pt(39.60, 42.80), "/TAMPER_SW", 0.6, 0.3)
 
-    # Local +3V3 regulator output trunk & core decoupling
+    # Local +3V3 regulator output trunk & core decoupling (stay clear of x=29.55 F.Cu left_vias via B.Cu/In2.Cu!)
     route_seg(r, gr, 0.50, ("U4", "5"), ("C20", "1"), net="+3V3")
     route_seg(r, gr, 0.50, ("C20", "1"), ("C21", "1"), net="+3V3")
-    route_seg(r, gr, 0.50, ("C20", "1"), ("C8", "1"), net="+3V3")
-    route_seg(r, gr, 0.50, ("C8", "1"), ("U1", "2"), net="+3V3")
+    r.via_near("C20", "1", max_r=2.5)
+    r.via_near("C21", "1", max_r=2.5)
+    r.via_near("R7", "1", max_r=2.5, prefer=(1.0, 0.0))
+    safe_track(r, "F.Cu", 0.45, ("C8", "1"), pt(29.8, 2.76), ("U1", "2"))
+    if r.via_problem(pt(29.8, 2.76), "+3V3", 0.6, 0.3) is None:
+        r.via(pt(29.8, 2.76), "+3V3", 0.6, 0.3)
 
+    # C8.2 GND via placed strictly west of ESP32_RF_KEEPOUT_4L (x=128..152) within 1.3mm of C8.2
+    safe_track(r, "F.Cu", 0.25, ("C8", "2"), pt(26.2, 2.0))
+    if r.via_problem(pt(26.2, 2.0), "GND", 0.45, 0.2) is None:
+        r.via(pt(26.2, 2.0), "GND", 0.45, 0.2)
     # Early GND vias on power/analog/RC decouplers & U3 caps BEFORE signals crowd them
     for early_gnd in [
         ("C1", "2"), ("C2", "2"), ("C3", "2"), ("C4", "2"), ("C5", "2"), ("C6", "2"),
-        ("C7", "2"), ("C8", "2"), ("C10", "2"), ("C11", "2"), ("C12", "2"), ("C13", "2"),
+        ("C7", "2"), ("C10", "2"), ("C11", "2"), ("C12", "2"), ("C13", "2"),
         ("C15", "2"), ("C16", "2"), ("C17", "2"), ("C18", "2"), ("C19", "2"),
         ("C22", "2"), ("C23", "2"), ("C24", "2"),
         ("R1", "2"), ("R3", "2"), ("R5", "2"), ("R20", "2"), ("R21", "2"),
@@ -832,8 +845,7 @@ def build(r):
     if r.via_problem(pt(47.40, 18.00), "/ESP_BOOT", 0.45, 0.2) is None:
         r.via(pt(47.40, 18.00), "/ESP_BOOT", 0.45, 0.2)
 
-    # Route SPI_MISO, SPI_MOSI, FLASH_CS, RTD_DRDY, RTD_CS BEFORE +3V3 B.Cu straps cross U8!
-    route_seg(r, gr, 0.22, pt(34.20, 20.90), pt(52.0, 14.30), net="/RTD_DRDY", prefer_layer="B.Cu")
+    # Route SPI_MISO, SPI_MOSI, FLASH_CS, RTD_CS BEFORE +3V3 B.Cu straps cross U8! (/RTD_DRDY routes right after U1 escapes)
     route_seg(r, gr, 0.22, pt(36.825, 21.00), ("R13", "2"), net="/RTD_CS", prefer_layer="B.Cu")
     route_seg(r, gr, 0.22, pt(40.635, 17.00), pt(35.8, 23.865), net="/SPI_MISO", prefer_layer="B.Cu")
     route_seg(r, gr, 0.22, pt(35.8, 23.865), pt(55.2, 10.5), net="/SPI_MISO", prefer_layer="B.Cu")
@@ -873,14 +885,15 @@ def build(r):
     connect_chain(r, gr, 0.25, [("R19", "1"), ("R27", "1"), ("R18", "1"), ("U9", "5")], net="+3V3", prefer_layer="B.Cu")
     # Route Analog Quiet Zone +3V3 feed (J11.1 -> FB1.2 via) and J5.2 -> PWR_IN2_3V3 before Block 3/4 buses!
     route_seg(r, gr, 0.30, ("J11", "1"), pt(54.2, 10.2), net="+3V3", prefer_layer="B.Cu")
-    if r.via_problem(pt(48.2, 45.2), "+3V3", 0.6, 0.3) is None:
-        r.via(pt(48.2, 45.2), "+3V3", 0.6, 0.3)
-    route_seg(r, gr, 0.30, ("J5", "2"), pt(48.2, 45.2), net="+3V3")
+    if r.via_problem(pt(49.6, 45.5), "+3V3", 0.6, 0.3) is None:
+        r.via(pt(49.6, 45.5), "+3V3", 0.6, 0.3)
+    route_seg(r, gr, 0.30, ("J5", "2"), pt(49.6, 45.5), net="+3V3")
     print("Block 3 Power trunks + In2.Cu +3V3 clusters done", flush=True)
 
     # =========================================================================
     # 3. SHORT INTERIOR CONNECTIONS (via staggered escapes onto B.Cu)
     # =========================================================================
+    route_seg(r, gr, 0.25, pt(45.715, 17.00), ("R27", "2"), net="/ONEWIRE_IO", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, pt(50.3, 1.6), ("R16", "2"), net="/CHG_STAT", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, pt(51.0, 4.03), pt(19.025, 29.95), net="/CHG_STDBY", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, left_vias["6"], ("R8", "2"), net="/DOOR_REED", prefer_layer="B.Cu")
@@ -897,8 +910,8 @@ def build(r):
     route_seg(r, gr, 0.25, ("SW2", "1", 0), ("C7", "1"), net="/ESP_BOOT")
     route_seg(r, gr, 0.25, ("C7", "1"), pt(47.40, 18.00), net="/ESP_BOOT", prefer_layer="B.Cu")
 
+    route_seg(r, gr, 0.22, pt(47.6, 23.8), ("J9", "5"), net="/SPI_CLK", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, pt(43.175, 20.80), ("R23", "1"), net="/LED_ALARM", prefer_layer="B.Cu")
-    route_seg(r, gr, 0.25, pt(45.715, 17.00), ("R27", "2"), net="/ONEWIRE_IO", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, pt(44.445, 15.40), pt(39.60, 42.80), net="/TAMPER_SW", prefer_layer="B.Cu")
     route_seg(r, gr, 0.22, right_vias["31"], v_r18_2 or ("R18", "2"), net="/RTD2_CS", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, right_vias["35"], ("R31", "1"), net="/HOOTER_PWM", prefer_layer="B.Cu")
@@ -907,22 +920,20 @@ def build(r):
     route_seg(r, gr, 0.25, ("R24", "2"), ("LED1", "2"), net="Net-(LED1-A)")
     route_seg(r, gr, 0.25, ("R22", "2"), ("LED2", "2"), net="Net-(LED2-A)")
     route_seg(r, gr, 0.25, ("R23", "2"), ("LED3", "2"), net="Net-(LED3-A)")
+    route_seg(r, gr, 0.22, pt(34.20, 20.90), pt(53.4, 14.30), net="/RTD_DRDY", prefer_layer="B.Cu")
     print("Block 4 Interior buses & U1 escapes done", flush=True)
 
     # =========================================================================
     # 4. EDGE / PANEL CONNECTORS (J5..J13) + early J5.2/J11.1 +3V3 joins
     # =========================================================================
-    route_seg(r, gr, 0.30, ("R19", "1"), ("J11", "1"), net="+3V3")
-    route_seg(r, gr, 0.30, ("J11", "1"), ("J5", "2"), net="+3V3")
+    route_seg(r, gr, 0.22, pt(35.8, 23.865), ("J9", "4"), net="/SPI_MISO", prefer_layer="B.Cu")
+    route_seg(r, gr, 0.22, v_r18_2 or ("R18", "2"), ("J9", "6"), net="/RTD2_CS", prefer_layer="B.Cu")
     route_seg(r, gr, 0.35, ("D5", "2"), ("J7", "2"), net="Net-(D5-A)")
     route_seg(r, gr, 0.35, ("D8", "2"), ("J13", "2"), net="Net-(D8-A)")
     route_seg(r, gr, 0.25, ("R26", "2"), ("J5", "3"), net="/I2C_SCL", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, pt(27.62, 36.80), ("J6", "1"), net="/DOOR_REED_EXT", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, pt(36.45, 44.00), ("J8", "1"), net="/MUTE_BTN_EXT", prefer_layer="B.Cu")
     route_seg(r, gr, 0.25, pt(39.60, 42.80), ("J12", "1"), net="/TAMPER_SW", prefer_layer="B.Cu")
-    route_seg(r, gr, 0.22, pt(35.8, 23.865), ("J9", "4"), net="/SPI_MISO", prefer_layer="B.Cu")
-    route_seg(r, gr, 0.22, pt(47.6, 23.8), ("J9", "5"), net="/SPI_CLK", prefer_layer="B.Cu")
-    route_seg(r, gr, 0.22, v_r18_2 or ("R18", "2"), ("J9", "6"), net="/RTD2_CS", prefer_layer="B.Cu")
     print("Block 5 Edge connectors done", flush=True)
 
     # =========================================================================
@@ -932,7 +943,7 @@ def build(r):
     route_seg(r, gr, 0.30, ("J9", "1"), ("R12", "1"), net="+3V3", prefer_layer="B.Cu")
     for p5_v in [("D1", "2"), ("Q3", "2"), ("C17", "1"), ("U5", "4"), ("TP1", "1")]:
         r.via_near(*p5_v, max_r=2.5)
-    for p3_extra in [("C20", "1"), ("C21", "1"), ("C8", "1")]:
+    for p3_extra in [("C20", "1"), ("C21", "1")]:
         r.via_near(*p3_extra, max_r=2.5)
     r.via_near("D2", "1", max_r=2.5, prefer=(1.0, 0.0))
     r.via_near("R7", "1", max_r=2.5, prefer=(1.0, 0.0))
@@ -977,6 +988,39 @@ def build(r):
     for rv in return_vias_gnd:
         if r.via_problem(rv, "GND", 0.6, 0.3) is None:
             r.via(rv, "GND", 0.6, 0.3)
+    # Thermal & pour stitching vias around U5 (TP4056) & U4 (TLV75733) and weak B.Cu GND zones
+    for tv in [
+        pt(12.2, 25.5), pt(13.4, 25.5), pt(12.2, 30.5), pt(13.4, 30.5),
+        pt(12.8, 31.5), pt(14.5, 31.8), pt(16.0, 32.2),
+        pt(22.4, 28.8), pt(22.4, 32.0), pt(24.2, 29.0),
+        pt(41.3, 21.3), pt(40.0, 27.5), pt(38.5, 29.4), pt(50.7, 8.6), pt(43.0, 29.8),
+    ]:
+        if r.via_problem(tv, "GND", 0.45, 0.2) is None:
+            r.via(tv, "GND", 0.45, 0.2)
+
+    # Ensure a <=0.98mm GND return via beside every SPI_CLK / SPI / USB layer-transition via (avoiding J3 NPTH holes!)
+    hs_nets = {"/SPI_CLK", "/SPI_MOSI", "/SPI_MISO", "/USB_D_P", "/USB_D_N", "Net-(J3-CC1)", "Net-(J3-CC2)"}
+    j3_npth = (pt(16.11, 53.0), pt(21.89, 53.0))
+    for v in list(r.vias):
+        vx, vy = v["at"]
+        vnet = v["net"]
+        if vnet not in hs_nets:
+            continue
+        if any(gv["net"] == "GND" and math.hypot(vx - gv["at"][0], vy - gv["at"][1]) <= 0.98 for gv in r.vias):
+            continue
+        placed = False
+        for rad in (0.70, 0.74, 0.78, 0.82, 0.86, 0.90, 0.94, 0.98):
+            for k in range(32):
+                ang = k * (math.pi / 16.0)
+                cand = (round(vx + rad * math.cos(ang), 3), round(vy + rad * math.sin(ang), 3))
+                if any(math.hypot(cand[0] - nx, cand[1] - ny) < 0.82 for nx, ny in j3_npth):
+                    continue
+                if r.via_problem(cand, "GND", 0.45, 0.2) is None:
+                    r.via(cand, "GND", 0.45, 0.2)
+                    placed = True
+                    break
+            if placed:
+                break
 
     print("Block 7 GND + return vias done", flush=True)
 
@@ -998,21 +1042,21 @@ def build(r):
     ], prio=1, solid=False, name="PWR_IN2_V5V_IN", clearance=0.15, min_thick=0.2, thermal_gap=0.30, thermal_bridge=0.40)
     r.zone("/VSYS", "In2.Cu", [
         pt(19.6, 13.4), pt(23.2, 13.4), pt(23.2, 24.5), pt(26.2, 24.5),
-        pt(26.2, 27.2), pt(23.0, 27.2), pt(22.8, 47.0), pt(56.6, 47.0),
-        pt(56.6, 21.5), pt(67.8, 21.5), pt(67.8, 24.6), pt(58.6, 24.6),
-        pt(58.6, 47.0), pt(62.8, 47.0), pt(62.8, 57.6), pt(58.8, 57.6),
+        pt(26.2, 27.2), pt(23.0, 27.2), pt(22.8, 47.0), pt(55.4, 47.0),
+        pt(55.4, 21.5), pt(67.8, 21.5), pt(67.8, 24.6), pt(59.4, 24.6),
+        pt(59.4, 47.0), pt(62.8, 47.0), pt(62.8, 57.6), pt(58.8, 57.6),
         pt(58.8, 49.4), pt(46.0, 49.4), pt(46.0, 50.6), pt(16.4, 50.6),
         pt(16.4, 47.0), pt(20.6, 47.0), pt(20.6, 32.8), pt(19.6, 32.8),
     ], prio=1, solid=False, name="PWR_IN2_VSYS", clearance=0.15, min_thick=0.2, thermal_gap=0.30, thermal_bridge=0.40)
     r.zone("+3V3", "In2.Cu", [
-        pt(24.2, 1.8), pt(32.5, 1.8), pt(32.5, 22.0), pt(49.5, 22.0),
-        pt(49.5, 45.6), pt(24.2, 45.6), pt(24.2, 27.8), pt(27.0, 27.8),
+        pt(24.2, 1.8), pt(32.5, 1.8), pt(32.5, 22.0), pt(50.2, 22.0),
+        pt(50.2, 46.0), pt(24.2, 46.0), pt(24.2, 27.8), pt(27.0, 27.8),
         pt(27.0, 23.8), pt(24.2, 23.8),
     ], prio=1, solid=False, name="PWR_IN2_3V3", clearance=0.15, min_thick=0.2, thermal_gap=0.30, thermal_bridge=0.40)
 
     # B.Cu: GND pour stitched to In1.Cu
     r.rect("GND", "B.Cu", OX + 0.3, OY + 0.3, OX + 79.7, OY + 59.7, prio=0, solid=False, name="GND_BOT_PLANE",
-           clearance=0.20, min_thick=0.20, thermal_gap=0.30, thermal_bridge=0.35)
+           clearance=0.20, min_thick=0.18, thermal_gap=0.25, thermal_bridge=0.30)
 
     # F.Cu: TP4056 thermal copper pour + dedicated GND vias inside it
     r.rect("GND", "F.Cu", OX + 9.0, OY + 22.0, OX + 17.5, OY + 34.0, prio=0, solid=True, name="GND_TP4056_THERM",

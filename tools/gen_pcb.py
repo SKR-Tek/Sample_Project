@@ -31,7 +31,7 @@ PLACEMENT = {
 
     # ESP32-S3-WROOM-1-N8R8 MCU Core (antenna overhangs y = -6.0..0.0 past top edge)
     "U1":  [40.0, 6.75, 0],
-    "C8":  [28.9, 1.8, 90],
+    "C8":  [28.3, 2.0, 180],
 
     # Reset (SW1, R7, C1) & Boot (SW2, C7)
     "SW1": [26.2, 7.2, 90],
@@ -47,7 +47,7 @@ PLACEMENT = {
     "R6":  [57.0, 19.4, 0],
     "FB1": [52.2, 10.2, 0],
     "C16": [52.2, 13.0, 0],
-    "C10": [52.2, 15.6, 0],
+    "C10": [52.2, 16.0, 270],
     "C9":  [52.2, 7.6, 0],
     "R13": [57.0, 9.2, 0],
     "SW2": [53.2, 24.6, 0],
@@ -93,7 +93,7 @@ PLACEMENT = {
     "J3":  [19.0, 55.6, 0],
     "D9":  [14.4, 46.2, 90],
     "C23": [13.4, 41.6, 0],
-    "C24": [17.0, 41.6, 0],
+    "C24": [22.4, 45.4, 180],
     "D3":  [18.1, 47.0, 90],
     "U6":  [25.8, 48.2, 0],
     "R28": [26.2, 51.8, 0],
@@ -122,7 +122,7 @@ PLACEMENT = {
     "R26": [30.9, 38.2, 0],
 
     # CR2032 Coin Cell Holder in clean bay (circle center = (67.6, 41.2), r = 11.6)
-    "BT1": [55.2, 41.2, 0],
+    "BT1": [54.3, 41.2, 0],
 
     # Digital ESD (U9), Mute Button (SW3), Debounce & Drivers (Mid-Center)
     "SW3": [21.6, 40.6, 90],
@@ -165,8 +165,8 @@ PLACEMENT = {
     "TP5": [18.6, 22.0, 0],
     "TP6": [47.6, 21.8, 0],
     "TP7": [44.8, 21.8, 0],
-    "TP8": [52.2, 2.2, 0],
-    "TP9": [55.2, 2.2, 0],
+    "TP8": [52.2, 2.35, 0],
+    "TP9": [55.2, 2.35, 0],
 }
 
 LABELS = {
@@ -175,7 +175,7 @@ LABELS = {
     "J3": {"text": "USB-C", "dx": -8.5, "dy": -3.2, "size": 1.0, "sides": "F"},
     "J4": {"text": "PT100", "dx": -7.5, "dy": -8.8, "size": 1.0, "sides": "F"},
     "J5": {"text": "OLED", "dx": 3.8, "dy": 2.3, "size": 1.0, "sides": "F"},
-    "J6": {"text": "DOOR", "dx": -1.0, "dy": -4.0, "size": 1.0, "sides": "F"},
+    "J6": {"text": "DOOR", "dx": -3.8, "dy": -4.0, "size": 1.0, "sides": "F"},
     "J7": {"text": "BUZZ", "dx": 1.2, "dy": -2.5, "size": 1.0, "sides": "F"},
     "J8": {"text": "MUTEJ", "dx": 6.6, "dy": 0.0, "size": 1.0, "sides": "F"},
     "J9": {"text": "SPI2", "dx": 7.6, "dy": -2.4, "size": 1.0, "sides": "F"},
@@ -185,7 +185,7 @@ LABELS = {
     "J13": {"text": "HOOT", "dx": 3.2, "dy": -2.4, "size": 1.0, "sides": "F"},
     "SW1": {"text": "RST", "dx": -4.8, "dy": 0.0, "size": 1.0, "sides": "F"},
     "SW2": {"text": "BOOT", "dx": 0.0, "dy": 3.8, "size": 1.0, "sides": "F"},
-    "SW3": {"text": "MUTE", "dx": 0.0, "dy": 4.8, "size": 1.0, "sides": "F"},
+    "SW3": {"text": "MUTE", "dx": 0.0, "dy": -4.5, "size": 1.0, "sides": "F"},
     "LED1": {"text": "PWR", "dx": -3.5, "dy": 0.0, "size": 1.0, "sides": "F"},
     "LED2": {"text": "NET", "dx": -3.5, "dy": 0.0, "size": 1.0, "sides": "F"},
     "LED3": {"text": "ALM", "dx": -3.5, "dy": 0.0, "size": 1.0, "sides": "F"},
